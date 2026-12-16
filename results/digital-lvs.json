@@ -1,0 +1,24 @@
+{
+  "top": "fft",
+  "log": "Congratulations! Netlists match.",
+  "matched_circuits": 339,
+  "logic_instances": 194774,
+  "hierarchical_mos_records": 3006,
+  "xref": {
+    "N1": 195954,
+    "P1": 2215,
+    "D1": 3006,
+    "NW": 1632,
+    "X1": 194774
+  },
+  "ambiguous_nets": 1632,
+  "confirmed_single_terminal_ties": 1632,
+  "sha256": {
+    "fft.gds": "9f13119712735e2f11d73db487b639dd9ffadd8c8824f9db2caf4073f7671b13",
+    "fft.cdl": "9f6b6dff050a1fcac610419f7723c2d97034ec5e31e96954aea4249b9850a187",
+    "ics55.lvs": "2146b5d7c1c4448cb93f77062bd1d52d8fb8afc961096e968f5334e5b55f30e8",
+    "fft.lvsdb": "dc7a3bea9cf05d79fc8a4c3474924d9a007f7847b2d9c29cc0ac88bcbd92c1ea",
+    "fft.extracted.cir": "c5bd387cbe52863bf603ae071592db4073e89d22b53d482949207e46d69a6ca0",
+    "lvs.log": "cf9f050d290c32264d58c8dd41937ac7f43bb94b0bf1cf519f26fdaa3fcbbfd7"
+  }
+}

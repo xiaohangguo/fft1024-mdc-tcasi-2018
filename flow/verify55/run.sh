@@ -23,7 +23,8 @@ python3 compare_cdl.py >compare_cdl.json
 sha256sum fft.gds fft.cdl top.cdl /inputs/dr5.{def,buf.v,odb} ics55.{drc,lvs,map,lyt} {S,L}.{cdl,gds} >evidence.sha256
 status=0
 if klayout -b -r ics55.lvs -rd input=fft.gds -rd topcell=fft -rd schematic=fft.cdl -rd report=fft.lvsdb -rd target_netlist=fft.extracted.cir -rd run_mode=deep >lvs.log 2>&1 &&
-   grep -Fq 'Congratulations! Netlists match.' lvs.log && test -s fft.lvsdb && test -s fft.extracted.cir; then
+   grep -Fq 'Congratulations! Netlists match.' lvs.log && test -s fft.lvsdb && test -s fft.extracted.cir &&
+   python3 audit_lvs.py >digital-lvs.json; then
     echo 'Digital LVS matched'
 else
     echo 'Review lvs.log'

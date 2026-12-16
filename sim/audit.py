@@ -60,4 +60,14 @@ for suffix,n,total in [('SVT',163,152436),('LVT',175,42338)]:
     check(len(group)==n and sum(int(m['placed']) for m in group)==total,suffix)
 check(all(int(m['reference_mos'])==int(m['extracted_mos'])>0 for m in logic),'MOS counts')
 check(sum(int(m['reference_mos']) for m in logic)==3006,'MOS total')
-print('PASS | cell-level LVS summary consistent | 338 masters | top-level connectivity separate')
+print('PASS | cell-level LVS summary consistent | 338 masters | independent master tests')
+
+import hashlib
+lvs=json.loads((r/'digital-lvs.json').read_text())
+log=(r/'lvs.log').read_bytes()
+check(hashlib.sha256(log).hexdigest()==lvs['sha256']['lvs.log'],'LVS log hash')
+check(log.decode().strip()==lvs['log']=='Congratulations! Netlists match.','LVS message')
+check(lvs['top']=='fft' and lvs['matched_circuits']==339,'LVS hierarchy')
+check(lvs['logic_instances']==lvs['xref']['X1']==194774 and lvs['hierarchical_mos_records']==lvs['xref']['D1']==3006,'LVS counts')
+check(lvs['ambiguous_nets']==lvs['xref']['NW']==lvs['confirmed_single_terminal_ties']==1632,'net warnings')
+print('PASS | full-core digital LVS log and summary consistent | 1632 single-terminal tie warnings')
