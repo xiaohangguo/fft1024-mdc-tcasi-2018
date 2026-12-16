@@ -1,0 +1,59 @@
+{
+  "ics55.lvs": {
+    "url": "https://raw.githubusercontent.com/iic-jku/IIC-OSIC-TOOLS/50f397eb4819278ac4127fbc5d689ad659401dbd/_build/images/open_pdks/ics55/libs.tech/klayout/lvs/ics55.lvs",
+    "git_blob_sha1": "6e0a0dd94be5166438000131c832dcb76f94f683",
+    "sha256": "2146b5d7c1c4448cb93f77062bd1d52d8fb8afc961096e968f5334e5b55f30e8"
+  },
+  "ics55.lyt": {
+    "url": "https://raw.githubusercontent.com/iic-jku/IIC-OSIC-TOOLS/50f397eb4819278ac4127fbc5d689ad659401dbd/_build/images/open_pdks/ics55/libs.tech/klayout/tech/ics55.lyt",
+    "git_blob_sha1": "5a0bdbb2d8aa121bacca54d97af53da6ed469af0",
+    "sha256": "b31afdc60da7578128d9e49773f0e77bcba871cff2c1d6fafe9e6830e60fc988"
+  },
+  "ics55.drc": {
+    "url": "https://raw.githubusercontent.com/ckdur/icsprout55-openpdk/5eb236951a973ad68903c731d73a58376a019dcf/icsprout55/libs.tech/klayout/tech/ics55.drc",
+    "git_blob_sha1": "c006b024f853ed03686089b43a78f55865e6c389",
+    "sha256": "5dc7eb4289902f5f111471c857f526de87aa8cd4e71d49a16084001c394f0004"
+  },
+  "S.cdl": {
+    "url": "https://raw.githubusercontent.com/openecos-projects/icsprout55-pdk/185a5ed6b261f81eafae02c60377b1adc9b39a13/IP/STD_cell/ICsprout55_SC9T_BASIC_SVT/cdl/ICsprout55_9TSVT_basic.cdl",
+    "git_blob_sha1": "d2b8f45d3b71ab6bfe5ece3427cd01bcec9b1a0c",
+    "sha256": "53fe9e653f9aabca0744f9613359c59ae8933fd1eaf548ea202ba9dd2091753d"
+  },
+  "L.cdl": {
+    "url": "https://raw.githubusercontent.com/openecos-projects/icsprout55-pdk/185a5ed6b261f81eafae02c60377b1adc9b39a13/IP/STD_cell/ICsprout55_SC9T_BASIC_LVT/cdl/ICsprout55_9TLVT_basic.cdl",
+    "git_blob_sha1": "61ffe6c4f04cf53911d557f3872e6850766de12a",
+    "sha256": "87a4bfd17e45c5f52a2e02fd67585de585a8036677de3f561487237f0be51909"
+  },
+  "ics55.map": {
+    "url": "https://raw.githubusercontent.com/ckdur/icsprout55-openpdk/5eb236951a973ad68903c731d73a58376a019dcf/icsprout55/libs.tech/klayout/tech/ics55.map",
+    "git_blob_sha1": "33fbb221b9c2b66c51dfa1537b400c00d43e12a5",
+    "sha256": "4d96377325e07887364057766ccb0b728caa8805352b0629613357d6469eb265"
+  },
+  "N551P6M_ecos.lef": {
+    "url": "https://raw.githubusercontent.com/openecos-projects/icsprout55-pdk/185a5ed6b261f81eafae02c60377b1adc9b39a13/prtech/techLEF/N551P6M_ecos.lef",
+    "git_blob_sha1": "b129f77d6c3b78d5e02070fc0542f2b8470aeb2f",
+    "sha256": "157d3a6a2b3fe4b5749ff52a5ee867b2b5176ed6baef6d70dfc36fdb2e05896f"
+  },
+  "ICsprout55_9TSVT_basic.lef": {
+    "url": "https://raw.githubusercontent.com/openecos-projects/icsprout55-pdk/185a5ed6b261f81eafae02c60377b1adc9b39a13/IP/STD_cell/ICsprout55_SC9T_BASIC_SVT/lef/ICsprout55_9TSVT_basic.lef",
+    "git_blob_sha1": "9c84d526c7e32c560c8c452acf76eeda93aec281",
+    "sha256": "f15864a159ef6518170bdfa56ff931e226741007f7d84ce19f9f98d3695c2fed"
+  },
+  "lvt/lvt.lef": {
+    "url": "https://raw.githubusercontent.com/openecos-projects/icsprout55-pdk/185a5ed6b261f81eafae02c60377b1adc9b39a13/IP/STD_cell/ICsprout55_SC9T_BASIC_LVT/lef/ICsprout55_9TLVT_basic.lef",
+    "git_blob_sha1": "89dd69974f4fc4ac6f2af59a451855054cd0eac9",
+    "sha256": "675b2a5f2264d60269f2b73db663f97ed733e71eac79d71de9f8dd41870861e2"
+  },
+  "L.gds": {
+    "url": "https://github.com/openecos-projects/icsprout55-pdk/releases/download/v2-2026.10.28/ICsprout55_SC9T_BASIC_LVT_gds.tar.bz2",
+    "archive_sha256": "4ad67827660f2da4fb8796913d0399d97e3bd7283f613d5c2f3d90c374f251f4",
+    "member": "gds/ICsprout55_9TLVT_basic.gds",
+    "sha256": "d43862a8ae451904ddd0a94965a75ebd985d753e3ccdfcb2c8e6c0bfcaaf85d2"
+  },
+  "S.gds": {
+    "url": "https://github.com/openecos-projects/icsprout55-pdk/releases/download/v2-2026.10.28/ICsprout55_SC9T_BASIC_SVT_gds.tar.bz2",
+    "archive_sha256": "d1a144f52280cff147f4cf9db4182844e5575470d102153ff447473ec35381da",
+    "member": "gds/ICsprout55_9TSVT_basic.gds",
+    "sha256": "b3b47c357fea3d3fc73b68ec481d94a23c3788c2356a7a1a87b89168691578ba"
+  }
+}

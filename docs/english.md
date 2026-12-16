@@ -22,3 +22,5 @@ The synchronous active-low reset clears control state. On input cycle t of a fra
 - The [paper](https://doi.org/10.1109/TCSI.2018.2831007) reports a 65 nm chip. The 0.4 V and 0.6 V points remain unverified. The routed results use custom distributed RC at a single typical corner. Some enclosure rules were skipped by the router. Full-deck DRC and LVS remain open.
 
 See the [design report](../report.md), [timing sweep](../results/timing.json) and [reproduction guide](reproduction.md). Original code is MIT licensed. Third-party libraries and physical databases are excluded.
+
+[Layout verification](verification.md) covers independent DEF/GDS placement and Verilog/CDL pin checks, plus the open digital LVS and DRC procedure. The [critical path diagram](../figures/critical.svg) joins placement origins in timing order. It is not a routed wire trace.

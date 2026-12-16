@@ -12,7 +12,7 @@ python3 flow/figures.py
 
 - `make check` 读取归档日志，检查三份 RTL、两份门级延迟仿真的 22 个首拍、总对数、时序判定、能耗公式和组件总数。此命令只复核数据。
 - `make test` 运行 Python 参考、重新生成 RTL 顶层与 ROM，在 build/regen 中逐文件比较，使用 Icarus 编译并运行三套设计，检查输出数据、有效窗口和缓冲占用。在 CPU 较慢的系统上请等待 ahead 运行完毕。
-- `python3 flow/figures.py` 重建 6 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
+- `python3 flow/figures.py` 重建 7 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
 
 Debian 或 Ubuntu 环境可用系统软件包 python3、make、iverilog、bash。回归没有 Python 第三方依赖。VCD、生成向量和 vvp 文件只写入 build/。脚本不会覆盖 rtl/。
 
@@ -56,6 +56,8 @@ make sta
 | 审计 | cut5.py、prove5 对状态与输出做组合等价检查。gating.py 根据使能占空比复核时钟活动 |
 
 实验脚本沿用容器路径 /reports、/sim 和 /rtl。授权输入包括 tech.lef、svt.lef、tt.lib、lvt/ 下的库、models.v 与对应物理数据库。部分 ECO 使用特定版本的实例名，只适用于对应快照。脚本不是通用工艺转换器。标准单元库、原始 DEF/GDS/ODB、SPEF、SDF、波形和包含商业单元实现的网表未打包。
+
+布线后 GDS、CDL、数字 LVS 和 DRC 的补充流程请参阅[验证手册](verification.md)。
 
 ## 4　复核与贡献
 

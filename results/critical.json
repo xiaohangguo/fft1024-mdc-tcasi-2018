@@ -1,0 +1,155 @@
+{
+  "required_ps": 2311.228,
+  "stages": [
+    {
+      "cell": "DFFQ",
+      "pin": "CK",
+      "origin_um": [
+        469.0,
+        183.6
+      ],
+      "increment_ps": 0.622,
+      "arrival_ps": 863.098
+    },
+    {
+      "cell": "DFFQ",
+      "pin": "Q",
+      "origin_um": [
+        469.0,
+        183.6
+      ],
+      "increment_ps": 159.763,
+      "arrival_ps": 1022.862
+    },
+    {
+      "cell": "NAND2B",
+      "pin": "Y",
+      "origin_um": [
+        473.6,
+        181.8
+      ],
+      "increment_ps": 86.044,
+      "arrival_ps": 1108.905
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        472.0,
+        180.0
+      ],
+      "increment_ps": 86.851,
+      "arrival_ps": 1195.757
+    },
+    {
+      "cell": "NOR2",
+      "pin": "Y",
+      "origin_um": [
+        471.0,
+        181.8
+      ],
+      "increment_ps": 44.212,
+      "arrival_ps": 1239.968
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        463.4,
+        180.0
+      ],
+      "increment_ps": 70.665,
+      "arrival_ps": 1310.634
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        461.0,
+        181.8
+      ],
+      "increment_ps": 109.755,
+      "arrival_ps": 1420.389
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        740.2,
+        167.4
+      ],
+      "increment_ps": 150.996,
+      "arrival_ps": 1571.385
+    },
+    {
+      "cell": "AOI222",
+      "pin": "Y",
+      "origin_um": [
+        745.6,
+        165.6
+      ],
+      "increment_ps": 137.673,
+      "arrival_ps": 1709.058
+    },
+    {
+      "cell": "NAND4",
+      "pin": "Y",
+      "origin_um": [
+        746.0,
+        167.4
+      ],
+      "increment_ps": 112.638,
+      "arrival_ps": 1821.696
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        744.8,
+        183.6
+      ],
+      "increment_ps": 107.702,
+      "arrival_ps": 1929.398
+    },
+    {
+      "cell": "AOI221",
+      "pin": "Y",
+      "origin_um": [
+        699.6,
+        183.6
+      ],
+      "increment_ps": 225.437,
+      "arrival_ps": 2154.835
+    },
+    {
+      "cell": "BUF",
+      "pin": "Y",
+      "origin_um": [
+        696.4,
+        187.2
+      ],
+      "increment_ps": 76.064,
+      "arrival_ps": 2230.898
+    },
+    {
+      "cell": "AOI22",
+      "pin": "Y",
+      "origin_um": [
+        495.0,
+        185.4
+      ],
+      "increment_ps": 65.042,
+      "arrival_ps": 2295.941
+    },
+    {
+      "cell": "DFFQ",
+      "pin": "D",
+      "origin_um": [
+        494.0,
+        187.2
+      ],
+      "increment_ps": 0.014,
+      "arrival_ps": 2295.954
+    }
+  ]
+}

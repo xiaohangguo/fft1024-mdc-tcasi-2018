@@ -6,7 +6,7 @@
 
 **每拍两个复数，每 512 拍一帧。** 同一组测试向量可以比较 16 位统一字长、非均匀字长和深流水三个实现。用一个命令重跑逐拍自检，或从公开数据复核精度、时序与能耗。
 
-[设计报告](report.md) · [实验手册](docs/reproduction.md) · [优化版 RTL](rtl/ahead.sv) · [定点参考](sim/model.py) · [时序数据](results/timing.json) · [English](docs/english.md)
+[设计报告](report.md) · [实验手册](docs/reproduction.md) · [版图核对](docs/verification.md) · [优化版 RTL](rtl/ahead.sv) · [定点参考](sim/model.py) · [时序数据](results/timing.json) · [English](docs/english.md)
 
 | RTL 回归 | 55 nm 布线后仿真 | 量化实验 |
 |---|---|---|
@@ -67,7 +67,13 @@ ahead PASS  11264 pairs   first 577   drain 577
 
 **为什么要给出失败点？** 标称 650.195 MHz 的建立裕量只有 15.274 ps。将互连 R 与 C 各提高 15% 后，650 MHz 的裕量变成 −57.341 ps。625 MHz 通过静态时序和 22 帧延迟仿真，裕量为 4.197 ps。[逐点数据与最差路径](results/timing.json)
 
+![布线后最差建立路径](figures/critical.svg)
+
+从寄存器 Q 到 D，两个端点的横向间距仅 25 µm。按时序点顺序，相邻单元分别出现 279.2 µm 向右和 201.4 µm 向左的跨度。图中连线表示逻辑次序，实际布线长度需另计。[路径数据](results/critical.json)
+
 ![真实布局组件分布](figures/density.svg)
+
+已核对 216,114 个放置实例和 214 个顶层端口，参考 CDL 与门级网表的 618,082 个信号引脚一致。[核对方法与范围](docs/verification.md)
 
 OpenROAD 报告所有网络已布通，最后一轮路由违规和天线违规均为零。部分 LEF58 包围规则被工具跳过，完整 DRC 与 LVS 尚未通过验证。[路由摘要](results/route.log)
 

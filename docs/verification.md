@@ -1,0 +1,40 @@
+# FFT dr5 版图交叉核对与数字 LVS
+
+本目录记录对报告中 55 nm 优化版 **同一个 dr5 数据库**的补充验证。工艺工具的默认开关、抽取方法和连接假设会影响结论。这里不把库的 MOS 标称耐压与 1.0 V 时序库的工作电压混用。
+
+## 从布线到比对
+
+1. 从原始 ODB 导出 DEF、Verilog 和 CDL。要求前两者与原布线结果逐字节相等。CDL 使用两套标准单元电路定义，保留 tap。
+2. 使用对应的两份 GDS 替换导入 DEF 时生成的 LEF 抽象，保留 VIA 和顶层路由。检查层映射、矩形边界及实例集合。独立读回 GDS，核对每个单元的类型、放置点和方向。对上下翻转单元按 1.8 µm 行高换算坐标。
+3. 将顶层 CDL 的位置参数按标准单元声明还原成命名端子，检查布线后 Verilog 的 145 个输出别名、逻辑连接、供电和基体端子。未使用的输出要求在 CDL 中为独立的未连接节点。此处检查的是参考网表，不能证明硅上阱和衬底连接。
+4. 单独测试两个阈值版本的 DFFQX1，均得到匹配。故意修改独立测试副本中一只 MOS 的宽度，比对如期失败。工作设计及上游规则没有为通过测试而修改。
+5. 运行顶层 fft 的深层次 KLayout LVS 与 DRC。LVS 需要成功退出、报告数据库、提取网表和明确匹配结论。DRC 同时检查规则执行异常、顶层单元名及结果数据库中的标记，不能只看进程退出状态。
+
+| 检查 | 实际观察 | 证据 |
+|---|---:|---|
+| DEF 与 GDS 放置 | 216,114 个实例、339 种单元，逐个匹配 | [几何核对](../results/geometry.json) |
+| 顶层端口 | 214 个不同端口，216 个文本标签 | [端口核对](../results/geometry.json) |
+| 门级网表与 CDL | 194,774 个非 tap 实例，618,082 个信号端子 | [连接核对](../results/compare_cdl.json) |
+| 电源及参考端子 | 779,096 个逻辑单元供电相关端子，21,340 个 tap | [供电核对](../results/compare_cdl.json) |
+| 未连接端子 | 1,132 个唯一的未连接节点 | [节点核对](../results/compare_cdl.json) |
+
+## 输入与开源规则
+
+- 工艺、标准单元及电路来自 [OpenECOS ICsprout55](https://github.com/openecos-projects/icsprout55-pdk/releases/tag/v2-2026.10.28) 的 9T SVT/LVT 库。技术 LEF 和两份单元 LEF 均按内容校验。
+- [IIC-OSIC-TOOLS 数字 LVS 规则](https://github.com/iic-jku/IIC-OSIC-TOOLS/blob/50f397eb4819278ac4127fbc5d689ad659401dbd/_build/images/open_pdks/ics55/libs.tech/klayout/lvs/ics55.lvs) 以三端 MOS 比较，W 和 L 容差为 1%，做并联及拆分栅合并。该规则未检查独立体端、完整阱连接或模拟器件，不可作为代工厂签核依据。
+- [开源 KLayout DRC 翻译规则](https://github.com/ckdur/icsprout55-openpdk/blob/5eb236951a973ad68903c731d73a58376a019dcf/icsprout55/libs.tech/klayout/tech/ics55.drc) 与 OpenROAD 路由器使用的检查口径不同。以完整 FFT 模块为输入，保留芯片级默认检查，密度边缘模式设为 check。裸核不含独立 IO 环或封装。
+- 版本、文件名和校验值见 [sources.json](../flow/verify55/sources.json)。外部资源由各自项目授权，不在本仓库内再分发。
+
+## 有原始物理数据库时如何复核
+
+把仓库中的脚本复制到一个新目录，来源为 flow/verify55。在确认上游许可和网络可用后，执行 `python3 inputs.py --fetch`，也可以按清单备好 11 份输入并离线运行 `python3 inputs.py`。下载器不解包整个归档，仅提取指定的 GDS 文件并检查哈希。
+
+运行环境需包含 OpenROAD、KLayout CLI（本次 0.30.0）、带 klayout.db 的 Python（本次 0.30.14）、Bash 和 Python 标准库。将工作目录挂载为 /work，原始 dr5.odb、dr5.def、dr5.buf.v、两份单元 LEF 和技术 LEF 所在目录只读挂载为 /inputs。LVT 的路径为 /inputs/lvt/lvt.lef。用下列命令串行执行，确保工作目录没有以前的结果。
+
+~~~bash
+cd /work
+export KLAYOUT_PYTHON=/opt/orfs-python/bin/python3
+bash run.sh
+~~~
+
+只有公开源码包时可以独立复跑 RTL、前端综合及公开结果核对。完整物理实验还需要匹配的数据库。图中的关键路径来自 `python3 critical.py p1538.max dr5.def`，线段只表示逻辑次序，竖向坐标已放大，不代表实际布线长度。

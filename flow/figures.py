@@ -120,3 +120,42 @@ for i,(key,scale,unit,title) in enumerate([('sqnr_dB',100,'dB','Signal quality')
   box(x,y+16,325,21,light,4);box(x,y+16,325*n/scale,21,c,4)
 text(44,449,'Same input rate   /   +42.04 dB SQNR   /   +55.7% area   /   +58.4% estimated power',20,ink,700)
 end('precision')
+cp=data('critical')
+st=cp['stages']
+assert len(st)==15 and st[0]['pin']=='CK' and st[-1]['pin']=='D'
+start(760)
+header('06    /    CRITICAL PATH','A short endpoint span hides a long detour','Worst setup path   /   1.538 ns period   /   nominal wire RC   /   55 nm typical')
+seq=st[1:]
+def xy(stage):
+ x,y=stage['origin_um']
+ return (round(92+(x-455)*3.43,2),round(337-(y-163)*5.75,2))
+def dot(x,y,r,c):
+ g.append(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="#ffffff" stroke-width="2"/>')
+box(42,155,1116,217,light,12)
+for j in range(6):
+ x=92+(460+56*j-455)*3.43
+ path(f'M{x} 184V337',line,1)
+ text(x,358,460+56*j,14,muted,400,'middle')
+text(1111,358,'µm',14,muted)
+for a,b in zip(seq,seq[1:]):
+ x,y=xy(a);u,v=xy(b)
+ path(f'M{x} {y}L{u} {v}',blue if u>x else green,3)
+for s in seq:
+ x,y=xy(s);dot(x,y,5,ink)
+for j,t in [(0,'Q'),(13,'D')]:
+ x,y=xy(seq[j]);dot(x,y,7,red);text(x-4,y-15,t,18,red,700,'middle')
+text(604,243,'279.2 µm east   →',17,blue,700,'middle')
+text(603,185,'←   201.4 µm west',17,green,700,'middle')
+text(45,407,'DEF origins joined in logic order. Horizontal scale in µm. Vertical scale exaggerated.',17,muted)
+text(45,462,'Incremental delay by timing point  /  ps',21,ink,700)
+for j,s in enumerate(seq):
+ x=83+79.5*j
+ h=s['increment_ps']*.65
+ box(x-24,651-h,48,h,red if s['increment_ps']>200 else blue if s['cell']!='BUF' else green,3)
+ text(x,641-h,f"{s['increment_ps']:.1f}" if h>1 else '<0.1'.replace('<','&lt;'),15,ink,600,'middle')
+ text(x,677,s['cell'] if j not in (0,13) else s['pin'],14,muted,600,'middle')
+path('M42 651H1158',line,1)
+text(45,727,'Arrival   2,295.954 ps',19,ink,700)
+text(446,727,'Required   2,311.228 ps',19,ink,700)
+text(881,727,'Slack   +15.274 ps',19,green,700)
+end('critical')
