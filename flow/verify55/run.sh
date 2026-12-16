@@ -11,6 +11,7 @@ python3 inputs.py
 for f in N551P6M_ecos.lef ICsprout55_9TSVT_basic.lef lvt/lvt.lef; do cmp "$f" "/inputs/$f"; done
 for f in fft.cdl fft.gds fft.lvsdb fft.lyrdb; do test ! -e "$f"; done
 bash cells.sh
+python3 test_markers.py
 bash negative.sh
 openroad -threads 2 -no_init -exit export.tcl >export.log 2>&1
 cmp check.v /inputs/dr5.buf.v
