@@ -1,0 +1,51 @@
+{
+  "challenge_id": "TCAS-I-2018-3291",
+  "task_version": "0.2-draft",
+  "challenge_level": "L1",
+  "status": "ported_frontend",
+  "paper_process": "BLOCKED",
+  "Nangate45": {
+    "var": {
+      "pairs": 11264,
+      "latency_edges": 529,
+      "interval": 512,
+      "clock_ns": 10,
+      "setup_hold_ns": [
+        6.5084,
+        0.091
+      ],
+      "steady_mW": 71.890652,
+      "batch_mW": 71.051538,
+      "nJ_per_fft": 368.08013824,
+      "batch_nJ": 8379.10787634,
+      "area_um2": 566565,
+      "sqnr_dB": 93.98571440111907
+    },
+    "uni": {
+      "pairs": 11264,
+      "latency_edges": 529,
+      "interval": 512,
+      "clock_ns": 10,
+      "setup_hold_ns": [
+        7.3379,
+        0.091
+      ],
+      "steady_mW": 45.385294,
+      "batch_mW": 44.850484,
+      "nJ_per_fft": 232.37270528000002,
+      "batch_nJ": 5289.21757812,
+      "area_um2": 363966,
+      "sqnr_dB": 51.948671633467285
+    }
+  },
+  "metrics": {
+    "low_rate": null,
+    "low_power": null,
+    "low_energy": null,
+    "nom_rate": null,
+    "nom_power": null,
+    "nom_energy": null,
+    "fmax": null,
+    "peak_rate": null
+  }
+}

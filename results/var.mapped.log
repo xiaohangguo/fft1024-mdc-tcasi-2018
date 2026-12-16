@@ -1,0 +1,9 @@
+Design area 566580 um^2 38% utilization.
+PASS var pairs 11264 FF 52649 AND 495945
+worst slack max 6.5084
+worst slack min 0.0910
+tns max 0.00
+WINDOW steady
+Total                4.1211780e-02 1.8340860e-02 1.2315582e-02 7.1868226e-02 100.0%
+WINDOW batch
+Total                4.0870283e-02 1.7851254e-02 1.2299354e-02 7.1020886e-02 100.0%

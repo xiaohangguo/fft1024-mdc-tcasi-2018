@@ -1,0 +1,25 @@
+VCD info: dumpfile build/ahead.vcd opened for output.
+frame           0 first         577
+frame           1 first        1089
+frame           2 first        1601
+frame           3 first        2113
+frame           4 first        2625
+frame           5 first        3137
+frame           6 first        3649
+frame           7 first        4161
+frame           8 first        4673
+frame           9 first        5185
+frame          10 first        5697
+frame          11 first        6209
+frame          12 first        6721
+frame          13 first        7233
+frame          14 first        7745
+frame          15 first        8257
+frame          16 first        8769
+frame          17 first        9281
+frame          18 first        9793
+frame          19 first       10305
+frame          20 first       10817
+frame          21 first       11329
+PASS pairs=      11264 first=        577 drain=                 577
+sim/tb.sv:30: $finish called at 118670000 (1ps)

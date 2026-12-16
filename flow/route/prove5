@@ -1,0 +1,4 @@
+set -eu
+cd /reports
+python3 cut5.py
+yosys-abc -c 'cec -n -T 180 aheadgM.cut.aig dr5.cut.aig'

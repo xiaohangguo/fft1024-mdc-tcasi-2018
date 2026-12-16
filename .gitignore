@@ -1,0 +1,16 @@
+build/
+__pycache__/
+*.pyc
+*.vcd
+*.vvp
+*.lib
+*.lef
+*.gds
+*.def
+*.spef
+*.sdf
+*.odb
+*.aag
+*.aig
+.env
+.oic/

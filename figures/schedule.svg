@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 422" width="1200" height="422" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1200" height="422" fill="#ffffff" rx="18"/>
+<text x="42" y="43" fill="#245ade" font-size="16" font-weight="700" text-anchor="start">04    /    STREAMING SCHEDULE</text>
+<text x="42" y="89" fill="#112641" font-size="34" font-weight="700" text-anchor="start">Latency and frame interval are different</text>
+<text x="42" y="122" fill="#506983" font-size="18" font-weight="400" text-anchor="start">Optimized RTL   •   consecutive 512-cycle frames   /   first two of 22 frames</text>
+<text x="41" y="214" fill="#112641" font-size="19" font-weight="700" text-anchor="start">Input</text>
+<rect x="175.0" y="180" width="300.08" height="58" rx="6" fill="#245ade"/>
+<text x="325.0" y="216" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Frame 0    /    0–511</text>
+<rect x="477.08" y="180" width="300.08" height="58" rx="6" fill="#007e73"/>
+<text x="627.0799999999999" y="216" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Frame 1    /    512–1023</text>
+<text x="41" y="317" fill="#112641" font-size="19" font-weight="700" text-anchor="start">Output</text>
+<rect x="515.4300000000001" y="283" width="300.08" height="58" rx="6" fill="#245ade"/>
+<text x="665.4300000000001" y="319" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Frame 0    /    577–1088</text>
+<rect x="817.51" y="283" width="300.08" height="58" rx="6" fill="#007e73"/>
+<text x="967.51" y="319" fill="#ffffff" font-size="18" font-weight="700" text-anchor="middle">Frame 1    /    1089–1600</text>
+<path d="M175 251v14h340.43v-14" stroke="#506983" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="345" y="292" fill="#506983" font-size="17" font-weight="700" text-anchor="middle">577 cycles</text>
+<text x="42" y="390" fill="#506983" font-size="18" font-weight="600" text-anchor="start">Last input   11,263</text>
+<text x="435" y="390" fill="#506983" font-size="18" font-weight="600" text-anchor="start">Last output   11,840</text>
+<text x="853" y="390" fill="#506983" font-size="18" font-weight="600" text-anchor="start">Batch   11,841 cycles</text>
+</svg>

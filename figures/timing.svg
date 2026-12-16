@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 555" width="1200" height="555" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1200" height="555" fill="#ffffff" rx="18"/>
+<text x="42" y="43" fill="#245ade" font-size="16" font-weight="700" text-anchor="start">02    /    EXTRACTED TIMING</text>
+<text x="42" y="89" fill="#112641" font-size="34" font-weight="700" text-anchor="start">Setup margin at the edge of the sweep</text>
+<text x="42" y="122" fill="#506983" font-size="18" font-weight="400" text-anchor="start">Detailed route   •   55 nm typical   /   1.0 V   /   25 °C   /   custom wire RC</text>
+<path d="M100 439.5H1150" stroke="#cfdeea" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="444.5" fill="#506983" font-size="16" font-weight="400" text-anchor="end">-50</text>
+<path d="M100 372.0H1150" stroke="#112641" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="377.0" fill="#506983" font-size="16" font-weight="400" text-anchor="end">0</text>
+<path d="M100 304.5H1150" stroke="#cfdeea" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="309.5" fill="#506983" font-size="16" font-weight="400" text-anchor="end">50</text>
+<path d="M100 237.0H1150" stroke="#cfdeea" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="242.0" fill="#506983" font-size="16" font-weight="400" text-anchor="end">100</text>
+<path d="M100 169.5H1150" stroke="#cfdeea" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="174.5" fill="#506983" font-size="16" font-weight="400" text-anchor="end">150</text>
+<text x="43" y="153" fill="#506983" font-size="15" font-weight="400" text-anchor="start">ps</text>
+<rect x="138" y="177.68099999999995" width="78" height="194.31900000000005" rx="3" fill="#245ade"/>
+<text x="177" y="166.68099999999995" fill="#245ade" font-size="17" font-weight="700" text-anchor="middle">+143.94</text>
+<text x="177" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">600 MHz</text>
+<rect x="288" y="350.75775" width="78" height="21.242250000000013" rx="3" fill="#245ade"/>
+<text x="327" y="339.75775" fill="#245ade" font-size="17" font-weight="700" text-anchor="middle">+15.73</text>
+<text x="327" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">650 MHz</text>
+<rect x="438" y="351.38009999999997" width="78" height="20.61990000000003" rx="3" fill="#245ade"/>
+<text x="477" y="340.38009999999997" fill="#245ade" font-size="17" font-weight="700" text-anchor="middle">+15.27</text>
+<text x="477" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">650.195 MHz</text>
+<rect x="588" y="372" width="78" height="10.226249999999993" rx="3" fill="#c84623"/>
+<text x="627" y="404.22625" fill="#c84623" font-size="17" font-weight="700" text-anchor="middle">-7.58</text>
+<text x="627" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">660 MHz</text>
+<rect x="738" y="276.3336" width="78" height="95.66640000000001" rx="3" fill="#007e73"/>
+<text x="777" y="265.3336" fill="#007e73" font-size="17" font-weight="700" text-anchor="middle">+70.86</text>
+<text x="777" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">600 MHz</text>
+<rect x="888" y="366.33405" width="78" height="5.665950000000009" rx="3" fill="#007e73"/>
+<text x="927" y="355.33405" fill="#007e73" font-size="17" font-weight="700" text-anchor="middle">+4.20</text>
+<text x="927" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">625 MHz</text>
+<rect x="1038" y="372" width="78" height="77.41035" rx="3" fill="#c84623"/>
+<text x="1077" y="471.41035" fill="#c84623" font-size="17" font-weight="700" text-anchor="middle">-57.34</text>
+<text x="1077" y="494" fill="#112641" font-size="16" font-weight="700" text-anchor="middle">650 MHz</text>
+<path d="M700 155V508" stroke="#cfdeea" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="396" y="534" fill="#245ade" font-size="16" font-weight="700" text-anchor="middle">NOMINAL RC</text>
+<text x="922" y="534" fill="#007e73" font-size="16" font-weight="700" text-anchor="middle">WIRE R AND C  × 1.15</text>
+</svg>

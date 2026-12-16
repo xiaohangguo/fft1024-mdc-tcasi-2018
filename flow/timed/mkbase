@@ -1,0 +1,5 @@
+set -eu
+cd /reports
+v=$1
+python3 mklinks.py "$v"
+iverilog -g2005 -s timedtb -DPERIOD="$2" -DLAT=577 -o "$v.raw" udps.v "$v.link.v" timedtb.sv

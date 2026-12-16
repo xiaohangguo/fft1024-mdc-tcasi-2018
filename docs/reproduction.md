@@ -1,0 +1,62 @@
+# 实验手册
+
+所有命令从仓库根目录执行。首次运行前确认 `python3 -c "assert __debug__"` 成功。Python 模型使用断言检查是否溢出。
+
+## 1　不需要许可库的验证
+
+~~~bash
+make check
+make test
+python3 flow/figures.py
+~~~
+
+- `make check` 读取归档日志，检查三份 RTL、两份门级延迟仿真的 22 个首拍、总对数、时序判定、能耗公式和组件总数。此命令只复核数据。
+- `make test` 运行 Python 参考、重新生成 RTL 顶层与 ROM，在 build/regen 中逐文件比较，使用 Icarus 编译并运行三套设计，检查输出数据、有效窗口和缓冲占用。在 CPU 较慢的系统上请等待 ahead 运行完毕。
+- `python3 flow/figures.py` 重建 6 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
+
+Debian 或 Ubuntu 环境可用系统软件包 python3、make、iverilog、bash。回归没有 Python 第三方依赖。VCD、生成向量和 vvp 文件只写入 build/。脚本不会覆盖 rtl/。
+
+### 独立编译优化版
+
+~~~bash
+mkdir -p build
+python3 sim/model.py
+iverilog -g2012 -s tb -DLAT=577 -DGOLD='"build/var.hex"' -DVCD='"build/ahead.vcd"' -o build/ahead.vvp rtl/ahead.sv rtl/var.sv sim/tb.sv
+vvp build/ahead.vvp
+~~~
+
+每套顶层均定义 fft。不要将 rtl 下所有 SV 文件一起编译。首个错误会输出周期、样本对索引、实际值与期望值。模型输入文件 SHA-256 应为 `45ef46007c1ccae84c050006f42248d21edec545042b06d60272e4cbe76dd7ff`。
+
+## 2　公开 Nangate45 前端
+
+使用 [OpenIC-EDA](https://github.com/OpenIC-Lab/openic-eda) 数字环境或等价 [ORFS](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) 安装。测试环境使用 Yosys 0.68+post、ABC、OpenROAD 26Q4、Icarus 12、g++ C++20。建议为映射验证留出至少 6 GiB 可用内存。FLOW_HOME 指向含 platforms/nangate45 的 flow 目录。
+
+~~~bash
+export FLOW_HOME=/OpenROAD-flow-scripts/flow
+make sta
+~~~
+
+1. `flow/syn.sh` 读取 core 与所选顶层，执行综合、DFF 映射、ABC 和扁平化。仅做综合可运行 `make synth`。
+2. `flow/repair.tcl` 预放置修复最大扇出并写缓冲网表。原始无缓冲网表的极端路径不能代替此步骤。
+3. `flow/aig.sh` 把映射单元功能转为 AIGER。C++ 回放器以参考数据逐拍核对，统计输入与寄存器 Q 的翻转和占空比。
+4. `flow/power.tcl` 以 10 ns 时钟读取活动，分别报告稳态与整批功耗。核对 build/ 下的 *.buf.log、*.replay.log 和 *.power.log。单位以工具输出为准，功率报告 Total 列的 W 乘 1000 得 mW。
+
+`make pnr` 是可选的 Nangate45 ORFS 布局布线入口，尚未在本次发布中端到端复跑。它使用 var 基线和 10 ns 约束，不能生成报告中 55 nm 的数字。
+
+## 3　受工艺输入限制的 55 nm 实验
+
+这部分公开用于审阅的设计脚本及实验结果。持有合规工艺资源的读者仍需准备对应版本的库、单元模型和中间网表。不要把其他工艺的文件改名代入。
+
+| 环节 | 脚本与输入 |
+|---|---|
+| 逻辑与门控 | rtl/ahead.sv 与 rtl/var.sv，flow/route/aheadgate.py、clockcheck.py、gverify.sh、replay.cpp |
+| 物理设计 | flow/route 下 afloor、aplace、atree、pad、route55、grow、two、droute、pdn55 与 dr5audit Tcl |
+| 寄生与时序 | wire.py 从已布线 DEF、LEF 和网络端点构造分布式 RC。sweep55.tcl 按 SRC、DST、MODE、MHZ 读取数据库与 SPEF，ACT 指定功耗激励 |
+| 延迟仿真 | flow/timed 下 mklinks.py、mkbase 和 pathlink.py 将 SDF 典型延迟编入 Icarus VVP，sim/timedtb.sv 核对采样边沿和输出 |
+| 审计 | cut5.py、prove5 对状态与输出做组合等价检查。gating.py 根据使能占空比复核时钟活动 |
+
+实验脚本沿用容器路径 /reports、/sim 和 /rtl。授权输入包括 tech.lef、svt.lef、tt.lib、lvt/ 下的库、models.v 与对应物理数据库。部分 ECO 使用特定版本的实例名，只适用于对应快照。脚本不是通用工艺转换器。标准单元库、原始 DEF/GDS/ODB、SPEF、SDF、波形和包含商业单元实现的网表未打包。
+
+## 4　复核与贡献
+
+提交改动前请先运行 make test。数值变更需同时解释误差与时序代价，注明 seed、时钟、工艺角和是否含重排。若修改旋转系数或顶层，先改 sim/generate.py，再在临时目录生成并审查差异。请勿提交工艺库、绝对主机路径、登录凭据或授权受限的原始日志。

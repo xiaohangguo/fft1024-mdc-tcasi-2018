@@ -1,0 +1,15 @@
+All nets routed: 1
+Design area 983547 um^2 51% utilization.
+MET2    2050711.50um    47%
+MET3    1965202.03um    45%
+MET4    217796.61um     5%
+MET5    104018.50um     2%
+[INFO DRT-0199]   Number of violations = 0.
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+Networks are equivalent.  Time =     0.75 sec
+PASS dr5 pairs 11264 FF 74233 AND 531582
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer CT
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer RV
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer T4V2
+[WARNING DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer VIA4

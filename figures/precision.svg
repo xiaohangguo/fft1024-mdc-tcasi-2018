@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 493" width="1200" height="493" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1200" height="493" fill="#ffffff" rx="18"/>
+<text x="42" y="43" fill="#245ade" font-size="16" font-weight="700" text-anchor="start">05    /    NUMERICAL DESIGN</text>
+<text x="42" y="89" fill="#112641" font-size="34" font-weight="700" text-anchor="start">Precision costs silicon</text>
+<text x="42" y="122" fill="#506983" font-size="18" font-weight="400" text-anchor="start">Same 22-frame input   /   SQNR on 16 random frames   /   Nangate45 at 100 MHz</text>
+<text x="44" y="190" fill="#112641" font-size="22" font-weight="700" text-anchor="start">Signal quality</text>
+<text x="44" y="238" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Fixed 16-bit</text>
+<text x="367" y="238" fill="#245ade" font-size="17" font-weight="700" text-anchor="end">51.95 dB</text>
+<rect x="44" y="254" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="44" y="254" width="168.8331828087687" height="21" rx="4" fill="#245ade"/>
+<text x="44" y="336" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Variable width</text>
+<text x="367" y="336" fill="#007e73" font-size="17" font-weight="700" text-anchor="end">93.99 dB</text>
+<rect x="44" y="352" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="44" y="352" width="305.453571803637" height="21" rx="4" fill="#007e73"/>
+<text x="419" y="190" fill="#112641" font-size="22" font-weight="700" text-anchor="start">Mapped area</text>
+<text x="419" y="238" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Fixed 16-bit</text>
+<text x="742" y="238" fill="#245ade" font-size="17" font-weight="700" text-anchor="end">0.364 mm²</text>
+<rect x="419" y="254" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="419" y="254" width="197.14825" height="21" rx="4" fill="#245ade"/>
+<text x="419" y="336" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Variable width</text>
+<text x="742" y="336" fill="#007e73" font-size="17" font-weight="700" text-anchor="end">0.567 mm²</text>
+<rect x="419" y="352" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="419" y="352" width="306.889375" height="21" rx="4" fill="#007e73"/>
+<text x="794" y="190" fill="#112641" font-size="22" font-weight="700" text-anchor="start">Estimated power</text>
+<text x="794" y="238" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Fixed 16-bit</text>
+<text x="1117" y="238" fill="#245ade" font-size="17" font-weight="700" text-anchor="end">45.39 mW</text>
+<rect x="794" y="254" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="794" y="254" width="184.377756875" height="21" rx="4" fill="#245ade"/>
+<text x="794" y="336" fill="#506983" font-size="17" font-weight="400" text-anchor="start">Variable width</text>
+<text x="1117" y="336" fill="#007e73" font-size="17" font-weight="700" text-anchor="end">71.89 mW</text>
+<rect x="794" y="352" width="325" height="21" rx="4" fill="#eff5fa"/>
+<rect x="794" y="352" width="292.05577375" height="21" rx="4" fill="#007e73"/>
+<text x="44" y="449" fill="#112641" font-size="20" font-weight="700" text-anchor="start">Same input rate   /   +42.04 dB SQNR   /   +55.7% area   /   +58.4% estimated power</text>
+</svg>
