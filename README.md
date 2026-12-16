@@ -77,7 +77,7 @@ ahead PASS  11264 pairs   first 577   drain 577
 
 ![真实布局组件分布](figures/density.svg)
 
-已核对 216,114 个放置实例和 214 个顶层端口，参考 CDL 与门级网表的 618,082 个信号引脚一致。[核对方法与范围](docs/verification.md)
+已核对 216,114 个放置实例和 214 个顶层端口，参考 CDL 与门级网表的 618,082 个信号引脚一致。另有 [338 种逻辑单元](results/cell-lvs.csv) 分别通过单元级数字 LVS，尚需核对顶层互连。[核对方法与范围](docs/verification.md)
 
 OpenROAD 报告所有网络已布通，最后一轮路由违规和天线违规均为零。部分 LEF58 包围规则被工具跳过，完整 DRC 与 LVS 尚未通过验证。[路由摘要](results/route.log)
 

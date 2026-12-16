@@ -18,6 +18,26 @@
 | 电源及参考端子 | 779,096 个逻辑单元供电相关端子，21,340 个 tap | [供电核对](../results/compare_cdl.json) |
 | 未连接端子 | 1,132 个唯一的未连接节点 | [节点核对](../results/compare_cdl.json) |
 
+## 逻辑单元逐项 LVS
+
+按最终 DEF 分组，针对每种逻辑单元各跑一次 KLayout 0.30.0 数字 LVS。每次只选对应的 GDS 顶层和 CDL 子电路。除日志明确匹配外，复核脚本还检查数据库中的顶层名称与匹配状态、提取文件以及两侧 MOS 记录数。
+
+| 库 | 版图与 CDL 匹配种数 | 在 dr5 中的实例数 |
+|---|---:|---:|
+| 9T SVT | 163 / 163 | 152,436 |
+| 9T LVT | 175 / 175 | 42,338 |
+| 合计 | **338 / 338** | **194,774** |
+| TAPX1 | 未检查阱及衬底 | 21,340 |
+
+两侧各有 3,006 条 MOS 记录，每种逻辑单元只计一次。实例数表示这些单元被使用的次数。单元之间的开路、短路和引脚接错仍需顶层 LVS 判断。[逐种结果 CSV](../results/cell-lvs.csv)
+
+在下文的 /work 工作目录中，准备好 check.def、S/L 两套 GDS、CDL 和 ics55.lvs 后，单独执行以下两步。使用新目录以免混入旧数据库。约十分钟的运行时间仅供参考。
+
+~~~bash
+bash used_lvs.sh
+python3 audit_used.py
+~~~
+
 ## 输入与开源规则
 
 - 工艺、标准单元及电路来自 [OpenECOS ICsprout55](https://github.com/openecos-projects/icsprout55-pdk/releases/tag/v2-2026.10.28) 的 9T SVT/LVT 库。技术 LEF 和两份单元 LEF 均按内容校验。

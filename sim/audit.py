@@ -47,3 +47,17 @@ check(sum(c['checks_clear'] for c in corners if c['MHz']==600)==5,'600 MHz corne
 a=json.loads((r/'annotation.json').read_text())
 check(a['unused_clock_load_outputs']+a['single_terminal_tie_nets']==a['unannotated']==2835 and not a['tie_nets_with_receivers'] and not a['partially_unannotated'],'annotation')
 print('PASS | 12 STA records consistent | 5/8 clear at 600 MHz | 2835 drivers classified')
+
+import csv
+with (r/'cell-lvs.csv').open() as f:
+    masters=list(csv.DictReader(f))
+check(len(masters)==len({m['cell'] for m in masters})==339,'distinct master names')
+tap,=[m for m in masters if m['status']=='TAP_UNCHECKED']
+check(tap['cell']=='TAPX1_9TSVT' and int(tap['placed'])==21340,'tap exclusion')
+logic=[m for m in masters if m['status']=='MATCH']
+for suffix,n,total in [('SVT',163,152436),('LVT',175,42338)]:
+    group=[m for m in logic if m['cell'].endswith(suffix)]
+    check(len(group)==n and sum(int(m['placed']) for m in group)==total,suffix)
+check(all(int(m['reference_mos'])==int(m['extracted_mos'])>0 for m in logic),'MOS counts')
+check(sum(int(m['reference_mos']) for m in logic)==3006,'MOS total')
+print('PASS | cell-level LVS summary consistent | 338 masters | top-level connectivity separate')
