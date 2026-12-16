@@ -180,3 +180,44 @@ for j,a in enumerate(rows):
 path('M650 193V625',ink,1)
 text(43,666,'Slew and capacitance columns count reported violations. SS = slow, TT = typical, FF = fast.',18,muted)
 end('corners')
+
+w=data('window')
+sta=max(data('critical')['stages'],key=lambda p:p['increment_ps'])
+assert w['gds_sha256']==data('digital-lvs')['sha256']['fft.gds']
+assert [round(1000*t) for t in sta['origin_um']]==w['center_nm']
+assert w['width_nm']==24000
+start(805)
+header('08    /    ROUTED GEOMETRY','Inside the worst setup path','24 × 24 µm window   /   top-level metal from the LVS input GDS   /   all nets in view')
+box(42,155,600,600,'#0a2039',0)
+for j in range(1,12):
+ pos=50*j
+ path(f'M{42+pos} 155v600M42 {155+pos}h600','#1b3651',1)
+colors=['#99acc7','#4798ff','#4fe4c4','#ffb25c','#ef87ba','#b59dff']
+for i,(key,rects) in enumerate(w['layers'].items()):
+ col=colors[i]
+ cmds=[]
+ for x,y,width,height in rects:
+  assert x>=0 and y>=0 and x+width<=24000 and y+height<=24000
+  cmds.append(f'M{x} {y}h{width}v{height}h{-width}Z')
+ if rects:g.append(f'<path d="{"".join(cmds)}" fill="{col}" fill-opacity=".79" transform="translate(42 755) scale(.025 -.025)"/>')
+ y=411+i*37
+ box(698,y-13,19,14,col,3)
+ text(734,y,key,17,ink,700)
+ text(1129,y,len(rects),18,ink,600,'end')
+path('M329 455h26M342 442v26',ink,6)
+path('M329 455h26M342 442v26',white,2.7)
+text(698,187,'CROSSHAIR   /   PLACEMENT ORIGIN',16,blue,700)
+text(698,240,sta['cell']+' / '+sta['pin'],36,ink,700)
+text(698,278,'x = %.1f µm     y = %.1f µm'%tuple(sta['origin_um']),21,muted)
+text(698,317,f"{sta['increment_ps']:.3f} ps   ·   largest STA increment",20,green,700)
+path('M698 343H1130',line)
+text(698,373,'LAYER',15,muted,700);text(1129,373,'CLIPPED SHAPES',15,muted,700,'end')
+path('M698 620H1130',line)
+text(698,663,'The crosshair marks the cell origin.',18,ink,600)
+text(698,697,'Colors identify metal layers. Vias and',17,muted)
+text(698,723,'cell interiors are omitted. Timing arcs',17,muted)
+text(698,749,'are shown in the separate path plot.',17,muted)
+path('M42 774v8M42 778H167M167 774v8',ink,2)
+text(180,784,'5 µm',16,ink,600)
+end('routing')
+

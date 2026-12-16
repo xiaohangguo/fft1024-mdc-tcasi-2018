@@ -24,3 +24,5 @@ The synchronous active-low reset clears control state. On input cycle t of a fra
 See the [design report](../report.md), [timing sweep](../results/timing.json) and [reproduction guide](reproduction.md). Original code is MIT licensed. Third-party libraries and physical databases are excluded.
 
 [Layout verification](verification.md) covers independent DEF/GDS placement and Verilog/CDL pin checks, plus the open digital LVS and DRC procedure. The [critical path diagram](../figures/critical.svg) joins placement origins in timing order. It is not a routed wire trace.
+
+The [routing detail](../figures/routing.svg) shows real top-level metal for all nets within 12 µm on each side of the AOI221 placement origin. It excludes via instances and library cell internals.

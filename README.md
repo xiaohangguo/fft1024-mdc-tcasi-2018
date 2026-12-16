@@ -71,6 +71,10 @@ ahead PASS  11264 pairs   first 577   drain 577
 
 从寄存器 Q 到 D，两个端点的横向间距仅 25 µm。按时序点顺序，相邻单元分别出现 279.2 µm 向右和 201.4 µm 向左的跨度。图中连线表示逻辑次序，实际布线长度需另计。[路径数据](results/critical.json)
 
+![最差路径 AOI221 附近的 24 微米布线窗口](figures/routing.svg)
+
+十字标在 AOI221 的放置原点。颜色区分顶层金属，图中包含窗口内各网络的走线，省略过孔和单元内部图形。[窗口坐标](results/window.json) · [GDS 提取脚本](flow/verify55/route_window.py)
+
 ![标称互连下的八角静态时序](figures/corners.svg)
 
 **600 MHz 在 8 个角中通过 5 个。** 三个 0.9 V 慢角均出现建立违规。最差慢角降至 225 MHz 后，建立和保持满足约束，仍有 697 处转换时间违规和 70 处电容违规。[12 组数据](results/corners.json) · [路径摘录](results/corner-paths.txt) · [降频分析见报告 §6.1](report.md)

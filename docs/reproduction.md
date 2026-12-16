@@ -12,7 +12,7 @@ python3 flow/figures.py
 
 - `make check` 读取归档日志，检查三份 RTL、两份门级延迟仿真的 22 个首拍、总对数、时序判定、能耗公式和组件总数。此命令只复核数据。
 - `make test` 运行 Python 参考、重新生成 RTL 顶层与 ROM，在 build/regen 中逐文件比较，使用 Icarus 编译并运行三套设计，检查输出数据、有效窗口和缓冲占用。在 CPU 较慢的系统上请等待 ahead 运行完毕。
-- `python3 flow/figures.py` 重建 8 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
+- `python3 flow/figures.py` 重建 9 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
 
 Debian 或 Ubuntu 环境可用系统软件包 python3、make、iverilog、bash。回归没有 Python 第三方依赖。VCD、生成向量和 vvp 文件只写入 build/。脚本不会覆盖 rtl/。
 
@@ -74,3 +74,13 @@ python3 audit_annotation.py check.v p1538.annotation check.def
 ## 4　复核与贡献
 
 提交改动前请先运行 make test。数值变更需同时解释误差与时序代价，注明 seed、时钟、工艺角和是否含重排。若修改旋转系数或顶层，先改 sim/generate.py，再在临时目录生成并审查差异。请勿提交工艺库、绝对主机路径、登录凭据或授权受限的原始日志。
+
+## 5　从版图重建布线窗口
+
+公开的 [window.json](../results/window.json) 只保存 24 µm 方窗内的顶层矩形。坐标相对于窗口左下角，单位为 nm，数组依次为左边界、下边界、宽、高。对原始 GDS 有访问权时，在仓库根目录使用带 klayout.db 的 Python 执行下列命令。可先对临时输出和公开文件做逐字节比较。
+
+~~~bash
+python3 flow/verify55/route_window.py /work/fft.gds results/critical.json > replay-window.json
+cmp replay-window.json results/window.json
+python3 flow/figures.py
+~~~
