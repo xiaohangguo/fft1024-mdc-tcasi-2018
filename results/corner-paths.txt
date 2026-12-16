@@ -1,0 +1,298 @@
+### pvt/ff_1p1_125c.log
+600 MHz ff_1p1_125c
+worst slack max 0.665974
+worst slack min 0.054911
+tns max 0.000000
+Startpoint: _203315_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _203350_ (rising edge-triggered flip-flop clocked by clk)
+               1.550400   data arrival time
+               2.216375   data required time
+               2.216375   data required time
+              -1.550400   data arrival time
+               0.665974   slack (MET)
+Startpoint: _205126_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _218525_ (rising edge-triggered flip-flop clocked by clk)
+               0.702393   data arrival time
+               0.647482   data required time
+               0.647482   data required time
+              -0.702393   data arrival time
+               0.054911   slack (MET)
+### pvt/ff_1p1_85c.log
+600 MHz ff_1p1_85c
+worst slack max 0.691340
+worst slack min 0.053936
+tns max 0.000000
+Startpoint: _203315_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _203350_ (rising edge-triggered flip-flop clocked by clk)
+               1.519155   data arrival time
+               2.210495   data required time
+               2.210495   data required time
+              -1.519155   data arrival time
+               0.691340   slack (MET)
+Startpoint: _205126_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _218525_ (rising edge-triggered flip-flop clocked by clk)
+               0.692697   data arrival time
+               0.638761   data required time
+               0.638761   data required time
+              -0.692697   data arrival time
+               0.053936   slack (MET)
+### pvt/ff_1p1_m40c.log
+600 MHz ff_1p1_m40c
+worst slack max 0.745694
+worst slack min 0.048616
+tns max 0.000000
+Startpoint: _163994_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: out_valid (output port clocked by clk)
+               0.720972   data arrival time
+               1.466667   data required time
+               1.466667   data required time
+              -0.720972   data arrival time
+               0.745694   slack (MET)
+Startpoint: _205126_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _218525_ (rising edge-triggered flip-flop clocked by clk)
+               0.645040   data arrival time
+               0.596424   data required time
+               0.596424   data required time
+              -0.645040   data arrival time
+               0.048616   slack (MET)
+### pvt/ss_0p9_125c.log
+600 MHz ss_0p9_125c
+worst slack max -1.912518
+worst slack min 0.170191
+tns max -22989.464844
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               4.892772   data arrival time
+               2.980254   data required time
+               2.980254   data required time
+              -4.892772   data arrival time
+              -1.912518   slack (VIOLATED)
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: _163808_ (rising edge-triggered flip-flop clocked by clk)
+               1.958170   data arrival time
+               1.787979   data required time
+               1.787979   data required time
+              -1.958170   data arrival time
+               0.170191   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_146317_/Y                              1.327000    1.774189   -0.447189 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+fanout45155/Y                           0.084256    0.105072   -0.020816 (VIOLATED)
+### pvt/ss_0p9_85c.log
+600 MHz ss_0p9_85c
+worst slack max -2.065392
+worst slack min 0.181948
+tns max -25423.861328
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               5.047798   data arrival time
+               2.982406   data required time
+               2.982406   data required time
+              -5.047798   data arrival time
+              -2.065392   slack (VIOLATED)
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: _163808_ (rising edge-triggered flip-flop clocked by clk)
+               2.009650   data arrival time
+               1.827702   data required time
+               1.827702   data required time
+              -2.009650   data arrival time
+               0.181948   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_146317_/Y                              1.327000    1.776106   -0.449106 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+fanout45155/Y                           0.081306    0.104251   -0.022945 (VIOLATED)
+### pvt/ss_0p9_m40c.log
+600 MHz ss_0p9_m40c
+worst slack max -2.480553
+worst slack min 0.191593
+tns max -32693.607422
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               5.426186   data arrival time
+               2.945633   data required time
+               2.945633   data required time
+              -5.426186   data arrival time
+              -2.480553   slack (VIOLATED)
+Startpoint: _230082_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _227522_ (rising edge-triggered flip-flop clocked by clk)
+               2.067055   data arrival time
+               1.875463   data required time
+               1.875463   data required time
+              -2.067055   data arrival time
+               0.191593   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+gmemclk155/E                            1.327000    1.900072   -0.573071 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+place39147/Y                            0.246404    0.278770   -0.032366 (VIOLATED)
+### pvt/tt_1p0_25c.log
+600 MHz tt_1p0_25c
+worst slack max 0.143940
+worst slack min 0.087477
+tns max 0.000000
+Startpoint: _203315_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _203350_ (rising edge-triggered flip-flop clocked by clk)
+               2.295954   data arrival time
+               2.439894   data required time
+               2.439894   data required time
+              -2.295954   data arrival time
+               0.143940   slack (MET)
+Startpoint: _205126_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _218525_ (rising edge-triggered flip-flop clocked by clk)
+               1.030343   data arrival time
+               0.942866   data required time
+               0.942866   data required time
+              -1.030343   data arrival time
+               0.087477   slack (MET)
+### pvt/tt_1p0_85c.log
+600 MHz tt_1p0_85c
+worst slack max 0.114507
+worst slack min 0.093548
+tns max 0.000000
+Startpoint: _203315_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _203350_ (rising edge-triggered flip-flop clocked by clk)
+               2.344734   data arrival time
+               2.459241   data required time
+               2.459241   data required time
+              -2.344734   data arrival time
+               0.114507   slack (MET)
+Startpoint: _205126_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _218525_ (rising edge-triggered flip-flop clocked by clk)
+               1.050514   data arrival time
+               0.956966   data required time
+               0.956966   data required time
+              -1.050514   data arrival time
+               0.093548   slack (MET)
+### low250/ss_0p9_125c.log
+250 MHz ss_0p9_125c
+worst slack max 0.420815
+worst slack min 0.170191
+tns max 0.000000
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               4.892772   data arrival time
+               5.313588   data required time
+               5.313588   data required time
+              -4.892772   data arrival time
+               0.420815   slack (MET)
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: _163808_ (rising edge-triggered flip-flop clocked by clk)
+               1.958170   data arrival time
+               1.787979   data required time
+               1.787979   data required time
+              -1.958170   data arrival time
+               0.170191   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_146317_/Y                              1.327000    1.774189   -0.447189 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+fanout45155/Y                           0.084256    0.105072   -0.020816 (VIOLATED)
+### low250/ss_0p9_85c.log
+250 MHz ss_0p9_85c
+worst slack max 0.267941
+worst slack min 0.181948
+tns max 0.000000
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               5.047798   data arrival time
+               5.315739   data required time
+               5.315739   data required time
+              -5.047798   data arrival time
+               0.267941   slack (MET)
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: _163808_ (rising edge-triggered flip-flop clocked by clk)
+               2.009650   data arrival time
+               1.827702   data required time
+               1.827702   data required time
+              -2.009650   data arrival time
+               0.181948   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+_146317_/Y                              1.327000    1.776106   -0.449106 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+fanout45155/Y                           0.081306    0.104251   -0.022945 (VIOLATED)
+### low250/ss_0p9_m40c.log
+250 MHz ss_0p9_m40c
+worst slack max -0.147220
+worst slack min 0.191593
+tns max -0.909444
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               5.426186   data arrival time
+               5.278966   data required time
+               5.278966   data required time
+              -5.426186   data arrival time
+              -0.147220   slack (VIOLATED)
+Startpoint: _230082_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _227522_ (rising edge-triggered flip-flop clocked by clk)
+               2.067055   data arrival time
+               1.875463   data required time
+               1.875463   data required time
+              -2.067055   data arrival time
+               0.191593   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+gmemclk155/E                            1.327000    1.900072   -0.573071 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+place39147/Y                            0.246404    0.278770   -0.032366 (VIOLATED)
+### low225/ss_0p9_m40c.log
+225 MHz ss_0p9_m40c
+worst slack max 0.297224
+worst slack min 0.191593
+tns max 0.000000
+Startpoint: _165424_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _165056_ (rising edge-triggered flip-flop clocked by clk)
+               5.426186   data arrival time
+               5.723410   data required time
+               5.723410   data required time
+              -5.426186   data arrival time
+               0.297224   slack (MET)
+Startpoint: _230082_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _227522_ (rising edge-triggered flip-flop clocked by clk)
+               2.067055   data arrival time
+               1.875463   data required time
+               1.875463   data required time
+              -2.067055   data arrival time
+               0.191593   slack (MET)
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+gmemclk155/E                            1.327000    1.900072   -0.573071 (VIOLATED)
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+place39147/Y                            0.246404    0.278770   -0.032366 (VIOLATED)

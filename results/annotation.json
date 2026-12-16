@@ -1,0 +1,7 @@
+{
+  "unannotated": 2835,
+  "unused_clock_load_outputs": 1132,
+  "single_terminal_tie_nets": 1703,
+  "tie_nets_with_receivers": 0,
+  "partially_unannotated": 0
+}

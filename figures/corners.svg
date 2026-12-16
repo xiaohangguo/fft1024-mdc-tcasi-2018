@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 702" width="1200" height="702" font-family="DejaVu Sans,Arial,sans-serif"><rect width="1200" height="702" fill="#ffffff" rx="18"/>
+<text x="42" y="43" fill="#245ade" font-size="16" font-weight="700" text-anchor="start">07    /    CELL LIBRARY SWEEP</text>
+<text x="42" y="89" fill="#112641" font-size="34" font-weight="700" text-anchor="start">600 MHz passes five of eight tested corners</text>
+<text x="42" y="122" fill="#506983" font-size="18" font-weight="400" text-anchor="start">Same routed design and nominal wire RC   /   time in ps   /   all points use propagated clocks</text>
+<text x="43" y="180" fill="#506983" font-size="16" font-weight="700" text-anchor="start">CELL CORNER</text>
+<text x="337" y="180" fill="#506983" font-size="16" font-weight="700" text-anchor="start">SETUP SLACK</text>
+<text x="851" y="180" fill="#506983" font-size="16" font-weight="700" text-anchor="start">HOLD</text>
+<text x="977" y="180" fill="#506983" font-size="16" font-weight="700" text-anchor="start">SLEW</text>
+<text x="1083" y="180" fill="#506983" font-size="16" font-weight="700" text-anchor="start">CAP</text>
+<rect x="33" y="196" width="1132" height="49" rx="5" fill="#eff5fa"/>
+<text x="44" y="226" fill="#112641" font-size="18" font-weight="600" text-anchor="start">TT    1.0 V     25 °C</text>
+<rect x="650" y="209" width="18.56826000000001" height="18" rx="3" fill="#007e73"/>
+<text x="677.56826" y="226" fill="#007e73" font-size="16" font-weight="700" text-anchor="start">+143.9</text>
+<text x="923" y="226" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+87.5</text>
+<text x="1034" y="226" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="1125" y="226" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="44" y="280" fill="#112641" font-size="18" font-weight="600" text-anchor="start">TT    1.0 V     85 °C</text>
+<rect x="650" y="263" width="14.771402999999964" height="18" rx="3" fill="#007e73"/>
+<text x="673.771403" y="280" fill="#007e73" font-size="16" font-weight="700" text-anchor="start">+114.5</text>
+<text x="923" y="280" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+93.5</text>
+<text x="1034" y="280" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="1125" y="280" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<rect x="33" y="304" width="1132" height="49" rx="5" fill="#eff5fa"/>
+<text x="44" y="334" fill="#112641" font-size="18" font-weight="600" text-anchor="start">SS    0.9 V    -40 °C</text>
+<rect x="330.008663" y="317" width="319.991337" height="18" rx="3" fill="#c84623"/>
+<text x="321.008663" y="334" fill="#c84623" font-size="16" font-weight="700" text-anchor="end">-2480.6</text>
+<text x="923" y="334" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+191.6</text>
+<text x="1034" y="334" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">697</text>
+<text x="1125" y="334" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">70</text>
+<text x="44" y="388" fill="#112641" font-size="18" font-weight="600" text-anchor="start">SS    0.9 V     85 °C</text>
+<rect x="383.564432" y="371" width="266.435568" height="18" rx="3" fill="#c84623"/>
+<text x="374.564432" y="388" fill="#c84623" font-size="16" font-weight="700" text-anchor="end">-2065.4</text>
+<text x="923" y="388" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+181.9</text>
+<text x="1034" y="388" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">516</text>
+<text x="1125" y="388" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">38</text>
+<rect x="33" y="412" width="1132" height="49" rx="5" fill="#eff5fa"/>
+<text x="44" y="442" fill="#112641" font-size="18" font-weight="600" text-anchor="start">SS    0.9 V    125 °C</text>
+<rect x="403.285178" y="425" width="246.71482200000003" height="18" rx="3" fill="#c84623"/>
+<text x="394.285178" y="442" fill="#c84623" font-size="16" font-weight="700" text-anchor="end">-1912.5</text>
+<text x="923" y="442" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+170.2</text>
+<text x="1034" y="442" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">491</text>
+<text x="1125" y="442" fill="#c84623" font-size="18" font-weight="600" text-anchor="end">35</text>
+<text x="44" y="496" fill="#112641" font-size="18" font-weight="600" text-anchor="start">FF    1.1 V    -40 °C</text>
+<rect x="650" y="479" width="96.194526" height="18" rx="3" fill="#007e73"/>
+<text x="755.194526" y="496" fill="#007e73" font-size="16" font-weight="700" text-anchor="start">+745.7</text>
+<text x="923" y="496" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+48.6</text>
+<text x="1034" y="496" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="1125" y="496" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<rect x="33" y="520" width="1132" height="49" rx="5" fill="#eff5fa"/>
+<text x="44" y="550" fill="#112641" font-size="18" font-weight="600" text-anchor="start">FF    1.1 V     85 °C</text>
+<rect x="650" y="533" width="89.18286" height="18" rx="3" fill="#007e73"/>
+<text x="748.18286" y="550" fill="#007e73" font-size="16" font-weight="700" text-anchor="start">+691.3</text>
+<text x="923" y="550" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+53.9</text>
+<text x="1034" y="550" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="1125" y="550" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="44" y="604" fill="#112641" font-size="18" font-weight="600" text-anchor="start">FF    1.1 V    125 °C</text>
+<rect x="650" y="587" width="85.91064600000004" height="18" rx="3" fill="#007e73"/>
+<text x="744.910646" y="604" fill="#007e73" font-size="16" font-weight="700" text-anchor="start">+666.0</text>
+<text x="923" y="604" fill="#112641" font-size="18" font-weight="600" text-anchor="end">+54.9</text>
+<text x="1034" y="604" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<text x="1125" y="604" fill="#506983" font-size="18" font-weight="600" text-anchor="end">0</text>
+<path d="M650 193V625" stroke="#112641" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="666" fill="#506983" font-size="18" font-weight="400" text-anchor="start">Slew and capacitance columns count reported violations. SS = slow, TT = typical, FF = fast.</text>
+</svg>

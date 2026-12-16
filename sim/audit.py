@@ -28,3 +28,22 @@ for name in ('uni','var'):
     for mode in ('max','min'):
         check(float(re.search('worst slack '+mode+r' +([-0-9.]+)',log)[1])>=0,name+' slack')
 print('PASS | mapped replay and timing evidence for uni and var')
+
+corners=json.loads((r/'corners.json').read_text())['corners']
+paths=(r/'corner-paths.txt').read_text().split('### ')[1:]
+check(len(paths)==len(corners)==12,'corner count')
+for row in corners:
+    key='{} MHz {}_{}_{}c'.format(row['MHz'],row['process'].lower(),str(row['V']).replace('.','p'),str(row['degC']).replace('-','m'))
+    block,=[s for s in paths if key in s.splitlines()]
+    for sense,field in [('max','setup_ps'),('min','hold_ps')]:
+        ns=float(re.search('worst slack '+sense+' ([-0-9.]+)',block)[1])
+        check(round(ns*1000,3)==row[field],key+' '+sense)
+    check(float(re.search('tns max ([-0-9.]+)',block)[1])==row['setup_tns_ns'],key+' TNS')
+    met=min(row['setup_ps'],row['hold_ps'])>=0 and row['setup_tns_ns']==0
+    check(met==row['timing_met'],key+' timing')
+    clear=met and not any(row[k+'_violations'] for k in ('slew','cap','fanout'))
+    check(clear==row['checks_clear'],key+' limits')
+check(sum(c['checks_clear'] for c in corners if c['MHz']==600)==5,'600 MHz corners')
+a=json.loads((r/'annotation.json').read_text())
+check(a['unused_clock_load_outputs']+a['single_terminal_tie_nets']==a['unannotated']==2835 and not a['tie_nets_with_receivers'] and not a['partially_unannotated'],'annotation')
+print('PASS | 12 STA records consistent | 5/8 clear at 600 MHz | 2835 drivers classified')

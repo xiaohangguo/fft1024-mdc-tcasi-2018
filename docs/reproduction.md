@@ -12,7 +12,7 @@ python3 flow/figures.py
 
 - `make check` 读取归档日志，检查三份 RTL、两份门级延迟仿真的 22 个首拍、总对数、时序判定、能耗公式和组件总数。此命令只复核数据。
 - `make test` 运行 Python 参考、重新生成 RTL 顶层与 ROM，在 build/regen 中逐文件比较，使用 Icarus 编译并运行三套设计，检查输出数据、有效窗口和缓冲占用。在 CPU 较慢的系统上请等待 ahead 运行完毕。
-- `python3 flow/figures.py` 重建 7 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
+- `python3 flow/figures.py` 重建 8 张矢量图。布局空间分布来自 results/density.json。若有自己的 DEF，可以运行 `python3 flow/density.py path/to/design.def` 得到新的 64×64 计数矩阵。该提取器假定矩形边界和单行放置坐标。
 
 Debian 或 Ubuntu 环境可用系统软件包 python3、make、iverilog、bash。回归没有 Python 第三方依赖。VCD、生成向量和 vvp 文件只写入 build/。脚本不会覆盖 rtl/。
 
@@ -58,6 +58,18 @@ make sta
 实验脚本沿用容器路径 /reports、/sim 和 /rtl。授权输入包括 tech.lef、svt.lef、tt.lib、lvt/ 下的库、models.v 与对应物理数据库。部分 ECO 使用特定版本的实例名，只适用于对应快照。脚本不是通用工艺转换器。标准单元库、原始 DEF/GDS/ODB、SPEF、SDF、波形和包含商业单元实现的网表未打包。
 
 布线后 GDS、CDL、数字 LVS 和 DRC 的补充流程请参阅[验证手册](verification.md)。
+
+### 复查单元库角和降频结果
+
+公开数据可直接核对 [12 个工作点](../results/corners.json) 和 [STA 摘录](../results/corner-paths.txt)。完整重跑需要原始物理数据库及获授权的 ICsprout55 9T v2 NLDM 库。将 dr5.odb、dr5.wire.spef、config.tcl 和 p600.sdc 挂载到 /inputs。在可写工作目录放入 [验证脚本](../flow/verify55) 和两个阈值版本的库。按 pvt.sh 列出的八个 CASE 分别命名为 S_CASE.lib 和 L_CASE.lib，例如 S_ss_0p9_m40c.lib 与 L_ss_0p9_m40c.lib，分别为 SVT 与 LVT。
+
+```bash
+bash pvt.sh
+python3 summarize_pvt.py . > replay.json
+python3 audit_annotation.py check.v p1538.annotation check.def
+```
+
+脚本只更换库和时钟周期，保留传播时钟、接口约束与标称 SPEF。先检查 600 MHz TT 25 °C 是否得到 +143.940 / +87.477 ps。汇总器还会核对最差路径报告、约束完整性和未标注数量。最后一条命令独立使用原始网表、标称注释报告及 DEF，输出分类见 [annotation.json](../results/annotation.json)。
 
 ## 4　复核与贡献
 

@@ -159,3 +159,24 @@ text(45,727,'Arrival   2,295.954 ps',19,ink,700)
 text(446,727,'Required   2,311.228 ps',19,ink,700)
 text(881,727,'Slack   +15.274 ps',19,green,700)
 end('critical')
+rows=[r for r in data('corners')['corners'] if r['MHz']==600]
+assert len(rows)==8
+start(702)
+header('07    /    CELL LIBRARY SWEEP','600 MHz passes five of eight tested corners','Same routed design and nominal wire RC   /   time in ps   /   all points use propagated clocks')
+for x,caption in [(43,'CELL CORNER'),(337,'SETUP SLACK'),(851,'HOLD'),(977,'SLEW'),(1083,'CAP')]:text(x,180,caption,16,muted,700)
+for j,a in enumerate(rows):
+ y=226+j*54
+ if j%2==0:box(33,y-30,1132,49,light,5)
+ text(44,y,f"{a['process']}    {a['V']:.1f} V    {a['degC']:>3} °C",18,ink,600)
+ s=a['setup_ps']
+ x=650+.129*s
+ c=green if s>=0 else red
+ box(min(650,x),y-17,abs(650-x),18,c,3)
+ text(x+(9 if s>=0 else -9),y,f'{s:+.1f}',16,c,700,'start' if s>=0 else 'end')
+ text(923,y,f"{a['hold_ps']:+.1f}",18,ink,600,'end')
+ for endx,tag in [(1034,'slew_violations'),(1125,'cap_violations')]:
+  count=a[tag]
+  text(endx,y,count,18,red if count else muted,600,'end')
+path('M650 193V625',ink,1)
+text(43,666,'Slew and capacitance columns count reported violations. SS = slow, TT = typical, FF = fast.',18,muted)
+end('corners')
