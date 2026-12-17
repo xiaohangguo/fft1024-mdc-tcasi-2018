@@ -83,3 +83,14 @@ bash run.sh
 | 2 | 规则未完整执行或清单不符 | 查看执行异常、规则数量和分类摘要 |
 
 `markers` 统计数据库中的 item 条数，`sum_multiplicity` 累加各条目的 multiplicity 字段。两者都不代表独立物理缺陷数。单元测试 DFFQX1_9TSVT 运行了 714 条规则，执行错误为零，数据库有 63 条标记。该值只用于测试解析器。运行 `python3 test_markers.py` 可重放该测试，包括仅在临时副本上构造的零标记、漏跑、异常、错误规则名及错误顶层样例。
+
+## 包围规则专项检查
+
+全核版图采用与数字 LVS 相同的 GDS。按固定默认规则清单筛出名称以 CT_EN_、V4_EN_、T4V2_EN_、RV_EN_ 开头的全部 12 个分类。首次合跑到达容器内存限制，退出码 137，该次作废。保留相同输入、层次模式和密度边缘参数，分两次顺序运行。
+
+| 选择 | 规则执行及数据库标记 | 查看日志 |
+|---|---|---|
+| CT 除下行外的 5 条，以及 V4、T4V2、RV 各 2 条 | 11 条，0 执行错误，0 标记 | [3,650.0 秒](../results/enc_ordinary.progress) |
+| CT_EN_4a_4b_4c | 1 条，0 执行错误，0 标记 | [8,295.5 秒](../results/enc_heavy.progress) |
+
+准备好上文的 test.lyrdb、evidence.sha256、fft.gds 和 ics55.drc 后，在 /work 运行 `bash enclosure.sh`。[解析器](../flow/verify55/enclosure.py)检查两组规则的并集、重复项、顶层、执行摘要和 XML 项目。原始数据库哈希及分组结果见 [enclosure.json](../results/enclosure.json)。运行时间随系统变化，公开日志的哈希只用于核对归档。完整 DRC 判据保持不变。

@@ -1,0 +1,15 @@
+SVRF layer GLOBAL:M1: 34.37s (incl. dependencies)
+SVRF layer GLOBAL:CT: 2.60s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:X: 4617.56s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:A: 4662.48s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:D1: 4665.24s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:B: 23.50s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:D2: 37.59s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:C1: 23.39s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:Y: 1811.13s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:C2: 1862.74s (incl. dependencies)
+SVRF layer CT_EN_4a_4b_4c:D3: 1904.49s (incl. dependencies)
+SVRF rule CT_EN_4a_4b_4c: 8291.58s
+SVRF: released MET1O MET1SLOTI M1 CTI CTBAR CT SRAMALL NODRC
+SVRF: 1 rules executed, 0 failed
+SVRF: total runtime 8295.5 s

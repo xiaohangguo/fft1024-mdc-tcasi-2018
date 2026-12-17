@@ -1,0 +1,42 @@
+{
+  "top": "fft",
+  "scope": "selected enclosure checks only",
+  "gds_sha256": "9f13119712735e2f11d73db487b639dd9ffadd8c8824f9db2caf4073f7671b13",
+  "deck_sha256": "5dc7eb4289902f5f111471c857f526de87aa8cd4e71d49a16084001c394f0004",
+  "groups": [
+    {
+      "group": "ordinary",
+      "rules": [
+        "CT_EN_1",
+        "CT_EN_2a",
+        "CT_EN_2b",
+        "CT_EN_3a_3b_3c",
+        "CT_EN_4d",
+        "RV_EN_1_2",
+        "RV_EN_3_4",
+        "T4V2_EN_2_EN_3",
+        "T4V2_EN_5_EN_6",
+        "V4_EN_2a_2b_2c",
+        "V4_EN_5a_5b"
+      ],
+      "markers": 0,
+      "execution_errors": 0,
+      "by_category": {},
+      "report_sha256": "4f66fd1e6d555df29e5f6e6ee842be321ccbb86e73bfee9fc7e387676e95af22",
+      "log_sha256": "0eedd292339f8bb6298f4c9478efb2b2b9b718c172b29ca93922d915f63f5428"
+    },
+    {
+      "group": "heavy",
+      "rules": [
+        "CT_EN_4a_4b_4c"
+      ],
+      "markers": 0,
+      "execution_errors": 0,
+      "by_category": {},
+      "report_sha256": "84e5e1b80b22e5e2e697fc38c9b360c75c9c0dc00a2e5de1eaf99397912a7b9c",
+      "log_sha256": "ef2688b4640c60f1506182a6a0779d46ab8bf1d13381875b4c4379cff5193f29"
+    }
+  ],
+  "selected_rules": 12,
+  "markers": 0
+}

@@ -83,7 +83,7 @@ ahead PASS  11264 pairs   first 577   drain 577
 
 已核对 216,114 个放置实例和 214 个顶层端口，参考 CDL 与门级网表的 618,082 个信号引脚一致。另有 [338 种逻辑单元](results/cell-lvs.csv) 分别通过单元级数字 LVS。**原始 GDS 与 CDL 的全核数字 LVS 匹配**，194,774 个逻辑实例均匹配。1,632 条配对歧义均为无接收端常量网。[数据库摘要](results/digital-lvs.json) · [核对方法与范围](docs/verification.md)
 
-OpenROAD 报告所有网络已布通，最后一轮路由违规和天线违规均为零。部分 LEF58 包围规则被工具跳过，全规则 DRC 仍待结果。三端数字 LVS 不检查阱和衬底连接。[路由摘要](results/route.log)
+OpenROAD 报告所有网络已布通，最后一轮路由违规和天线违规均为零。部分 LEF58 包围规则被工具跳过，针对 CT、VIA4、T4V2 和 RV 的 [12 条包围规则](results/enclosure.json)均为零标记，714 条全规则 DRC 仍待结果。三端数字 LVS 不检查阱和衬底连接。[路由摘要](results/route.log)
 
 ## 精度、面积与功耗
 

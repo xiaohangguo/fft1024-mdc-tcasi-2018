@@ -1,0 +1,52 @@
+SVRF layer GLOBAL:CT: 2.96s (incl. dependencies)
+SVRF layer GLOBAL:M1: 34.82s (incl. dependencies)
+SVRF rule CT_EN_1: 125.75s
+SVRF: released CTI CTBAR MET1O MET1SLOTI POLYI ACTI
+SVRF layer CT_EN_2a:X: 7.45s (incl. dependencies)
+SVRF layer CT_EN_2a:Y: 42.58s (incl. dependencies)
+SVRF rule CT_EN_2a: 42.98s
+SVRF layer CT_EN_2b:X: 32.64s (incl. dependencies)
+SVRF layer CT_EN_2b:A: 39.10s (incl. dependencies)
+SVRF layer CT_EN_2b:D2: 41.80s (incl. dependencies)
+SVRF rule CT_EN_2b: 53.51s
+SVRF: released AA
+SVRF layer CT_EN_3a_3b_3c:X: 52.06s (incl. dependencies)
+SVRF layer CT_EN_3a_3b_3c:D1: 60.28s (incl. dependencies)
+SVRF layer CT_EN_3a_3b_3c:A: 3.68s (incl. dependencies)
+SVRF layer CT_EN_3a_3b_3c:D2: 5.95s (incl. dependencies)
+SVRF layer CT_EN_3a_3b_3c:B: 7.67s (incl. dependencies)
+SVRF rule CT_EN_3a_3b_3c: 86.29s
+SVRF: released PO
+SVRF layer CT_EN_4d:M1_CHECK: 3225.14s (incl. dependencies)
+SVRF layer CT_EN_4d:CT_CHECK: 3225.60s (incl. dependencies)
+SVRF rule CT_EN_4d: 3236.62s
+SVRF: released CT M1
+SVRF layer GLOBAL:V4_ORG: 1.89s (incl. dependencies)
+SVRF layer GLOBAL:V4: 1.89s (incl. dependencies)
+SVRF layer GLOBAL:M4: 3.08s (incl. dependencies)
+SVRF layer V4_EN_2a_2b_2c:X: 21.46s (incl. dependencies)
+SVRF rule V4_EN_2a_2b_2c: 24.58s
+SVRF: released SRAMALL VIA4I VIA4BAR V4_ORG MET4O MET4SLOTI M4
+SVRF layer GLOBAL:M5: 2.45s (incl. dependencies)
+SVRF layer V4_EN_5a_5b:X: 10.09s (incl. dependencies)
+SVRF layer V4_EN_5a_5b:Y: 3.61s (incl. dependencies)
+SVRF rule V4_EN_5a_5b: 21.93s
+SVRF: released V4 MET5O MET5SLOTI
+SVRF layer GLOBAL:T4V2: 1.88s (incl. dependencies)
+SVRF layer T4V2_EN_2_EN_3:X: 10.92s (incl. dependencies)
+SVRF layer T4V2_EN_2_EN_3:Y: 3.59s (incl. dependencies)
+SVRF rule T4V2_EN_2_EN_3: 22.69s
+SVRF: released M5 T4V2I T4V2BAR
+SVRF layer GLOBAL:T4M2: 1.91s (incl. dependencies)
+SVRF rule T4V2_EN_5_EN_6: 14.24s
+SVRF: released T4V2 T4M2O T4M2SLOTI
+SVRF layer GLOBAL:T2M2: 0.77s (incl. dependencies)
+SVRF layer GLOBAL:T8M2: 0.78s (incl. dependencies)
+SVRF layer RV_EN_1_2:X11: 7.50s (incl. dependencies)
+SVRF rule RV_EN_1_2: 9.37s
+SVRF: released T4M2 RV T2M2O T2M2 T8M2O T8M2
+SVRF layer RV_EN_3_4:X11: 4.71s (incl. dependencies)
+SVRF rule RV_EN_3_4: 8.19s
+SVRF: released NODRC SRINGBLK RDLV RDLI RDL FUTR GRBLK GRID
+SVRF: 11 rules executed, 0 failed
+SVRF: total runtime 3650.0 s
