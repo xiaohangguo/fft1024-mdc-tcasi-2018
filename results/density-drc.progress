@@ -1,0 +1,99 @@
+SVRF layer GLOBAL:AA_ALL: 2.80s (incl. dependencies)
+SVRF rule ACT_D_1_min: 35.87s
+SVRF: released ACTI ACTDMI
+SVRF rule ACT_D_1_max: 0.00s
+SVRF rule ACT_D_2: 1.13s
+SVRF: released ACTDMBLK AADUMB
+SVRF layer GLOBAL:BULK: 0.53s (incl. dependencies)
+SVRF rule ACT_D_3: 14.51s
+SVRF rule ACT_D_4_min: 13.51s
+SVRF rule ACT_D_4_max: 0.00s
+SVRF: released AA_ALL
+SVRF layer GLOBAL:PO_ALL: 2.41s (incl. dependencies)
+SVRF rule PO_D_1_min: 35.07s
+SVRF: released POLYI POLYDMI
+SVRF rule PO_D_1_max: 0.00s
+SVRF rule PO_D_2_min: 84.29s
+SVRF rule PO_D_2_max: 0.00s
+SVRF rule PO_D_3: 31.37s
+SVRF: released BULK PO_ALL
+SVRF layer GLOBAL:M1ALLI: 3203.42s (incl. dependencies)
+SVRF layer GLOBAL:GRID: 0.90s (incl. dependencies)
+SVRF layer MET1_D_1_min:CHECK_REGION_1: 3.06s (incl. dependencies)
+SVRF rule MET1_D_1_min: 3331.32s
+SVRF: released MET1O MET1SLOTI MET1DMI GRBLK
+SVRF layer MET1_D_1_max:CHECK_REGION_1: 2.54s (incl. dependencies)
+SVRF rule MET1_D_1_max: 128.01s
+SVRF layer MET1_D_2:X: 120.03s (incl. dependencies)
+SVRF rule MET1_D_2: 120.37s
+SVRF layer GLOBAL:DENSITY_CHECKAREA: 0.64s (incl. dependencies)
+SVRF layer MET1_D_3:X: 41.36s (incl. dependencies)
+SVRF rule MET1_D_3: 42.24s
+SVRF: released M1ALLI
+SVRF layer GLOBAL:MET2O: 1.31s (incl. dependencies)
+SVRF layer GLOBAL:M2ALLI: 36.36s (incl. dependencies)
+SVRF layer M2_D_1_min:CHECK_REGION_1: 2.18s (incl. dependencies)
+SVRF rule M2_D_1_min: 70.46s
+SVRF: released MET2O MET2SLOTI MET2DMI
+SVRF layer M2_D_1_max:CHECK_REGION_1: 2.55s (incl. dependencies)
+SVRF rule M2_D_1_max: 34.31s
+SVRF layer M2_D_2:X: 29.55s (incl. dependencies)
+SVRF rule M2_D_2: 30.14s
+SVRF: released MET2DMBLK M2DUMB
+SVRF layer M2_D_3:X: 11.43s (incl. dependencies)
+SVRF rule M2_D_3: 12.40s
+SVRF: released M2ALLI
+SVRF layer GLOBAL:MET3O: 0.71s (incl. dependencies)
+SVRF layer GLOBAL:M3ALLI: 15.75s (incl. dependencies)
+SVRF layer M3_D_1_min:CHECK_REGION_1: 2.22s (incl. dependencies)
+SVRF rule M3_D_1_min: 29.56s
+SVRF: released MET3O MET3SLOTI MET3DMI
+SVRF layer M3_D_1_max:CHECK_REGION_1: 2.56s (incl. dependencies)
+SVRF rule M3_D_1_max: 14.00s
+SVRF layer M3_D_2:X: 9.92s (incl. dependencies)
+SVRF rule M3_D_2: 10.42s
+SVRF: released MET3DMBLK M3DUMB
+SVRF layer M3_D_3:X: 4.96s (incl. dependencies)
+SVRF rule M3_D_3: 5.97s
+SVRF: released M3ALLI
+SVRF layer GLOBAL:M4ALLI: 4.17s (incl. dependencies)
+SVRF layer M4_D_1_min:CHECK_REGION_1: 2.16s (incl. dependencies)
+SVRF rule M4_D_1_min: 8.38s
+SVRF: released MET4O MET4SLOTI MET4DMI
+SVRF layer M4_D_1_max:CHECK_REGION_1: 2.54s (incl. dependencies)
+SVRF rule M4_D_1_max: 4.49s
+SVRF layer M4_D_2:X: 1.02s (incl. dependencies)
+SVRF rule M4_D_2: 1.58s
+SVRF: released MET4DMBLK M4DUMB
+SVRF layer M4_D_3:X: 1.40s (incl. dependencies)
+SVRF rule M4_D_3: 2.36s
+SVRF: released M4ALLI
+SVRF layer GLOBAL:M5ALLI: 2.90s (incl. dependencies)
+SVRF layer M5_D_1_min:CHECK_REGION_1: 2.16s (incl. dependencies)
+SVRF rule M5_D_1_min: 6.44s
+SVRF: released MET5O MET5SLOTI MET5DMI
+SVRF layer M5_D_1_max:CHECK_REGION_1: 2.53s (incl. dependencies)
+SVRF rule M5_D_1_max: 3.80s
+SVRF: released DRC:1
+SVRF rule M5_D_2: 0.94s
+SVRF: released MET5DMBLK M5DUMB
+SVRF layer M5_D_3:X: 1.18s (incl. dependencies)
+SVRF rule M5_D_3: 2.11s
+SVRF: released M5ALLI
+SVRF layer GLOBAL:T4M2ALLI: 2.79s (incl. dependencies)
+SVRF layer T4M2_D_1_min:X: 4.02s (incl. dependencies)
+SVRF layer T4M2_D_1_min:Y: 0.94s (incl. dependencies)
+SVRF rule T4M2_D_1_min: 5.30s
+SVRF: released T4M2O T4M2SLOTI T4M2DMI
+SVRF rule T4M2_D_1_max: 0.45s
+SVRF layer T4M2_D_2:CHECK_AREA: 0.53s (incl. dependencies)
+SVRF layer T4M2_D_2:X: 0.84s (incl. dependencies)
+SVRF rule T4M2_D_2: 1.09s
+SVRF: released T4M2DMBLK T4M2DUMB
+SVRF layer T4M2_D_3:X: 1.15s (incl. dependencies)
+SVRF rule T4M2_D_3: 1.47s
+SVRF: released NODRC SRINGBLK GRID INDALL DENSITY_CHECKAREA T4M2ALLI
+SVRF rule SR_CORNER_1: 0.03s
+SVRF rule FRAME_R_1: 0.00s
+SVRF: 37 rules executed, 0 failed
+SVRF: total runtime 4092.8 s

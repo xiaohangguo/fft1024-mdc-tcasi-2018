@@ -1,0 +1,42 @@
+{
+  "top": "fft",
+  "rules_expected": 714,
+  "rules_executed": 37,
+  "execution_errors": 0,
+  "report_categories": 37,
+  "category_sha256": "122eacb76fcc76fb6face602e58a3c6b3fd8187e7374e2dcf9ae09828b045ec5",
+  "coverage_complete": false,
+  "markers": 43,
+  "sum_multiplicity": 43,
+  "by_category": {
+    "SR_CORNER_1": 21,
+    "M2_D_1_min": 7,
+    "ACT_D_3": 3,
+    "MET1_D_3": 2,
+    "M3_D_1_min": 2,
+    "ACT_D_1_min": 1,
+    "ACT_D_4_min": 1,
+    "PO_D_1_min": 1,
+    "PO_D_2_min": 1,
+    "M4_D_1_min": 1,
+    "M5_D_1_min": 1,
+    "T4M2_D_1_min": 1,
+    "FRAME_R_1": 1
+  },
+  "multiplicity_by_category": {
+    "SR_CORNER_1": 21,
+    "M2_D_1_min": 7,
+    "ACT_D_3": 3,
+    "MET1_D_3": 2,
+    "M3_D_1_min": 2,
+    "ACT_D_1_min": 1,
+    "ACT_D_4_min": 1,
+    "PO_D_1_min": 1,
+    "PO_D_2_min": 1,
+    "M4_D_1_min": 1,
+    "M5_D_1_min": 1,
+    "T4M2_D_1_min": 1,
+    "FRAME_R_1": 1
+  },
+  "clean_in_this_run": false
+}

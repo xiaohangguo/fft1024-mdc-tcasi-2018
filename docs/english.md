@@ -26,3 +26,5 @@ See the [design report](../report.md), [timing sweep](../results/timing.json) an
 [Layout verification](verification.md) covers independent DEF/GDS placement and Verilog/CDL pin checks, plus the open digital LVS and DRC procedure. The [critical path diagram](../figures/critical.svg) joins placement origins in timing order. It is not a routed wire trace.
 
 The [routing detail](../figures/routing.svg) shows real top-level metal for all nets within 12 µm on each side of the AOI221 placement origin. It excludes via instances and library cell internals.
+
+A separate 37-rule density and boundary run completed with zero execution errors and 43 markers. The full 714-rule run remains in progress. [Summary and categories](../results/density-drc.json) · [marker database](../results/density-drc.lyrdb).

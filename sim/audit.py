@@ -87,3 +87,19 @@ for group in enc['groups']:
 check(len(seen)==enc['selected_rules']==12 and not enc['markers'],'selected checks')
 check(seen==set('CT_EN_1 CT_EN_2a CT_EN_2b CT_EN_3a_3b_3c CT_EN_4a_4b_4c CT_EN_4d V4_EN_2a_2b_2c V4_EN_5a_5b T4V2_EN_2_EN_3 T4V2_EN_5_EN_6 RV_EN_1_2 RV_EN_3_4'.split()),'enclosure names')
 print('PASS | 12 enclosure rule logs and summaries consistent | separate from full DRC')
+
+import xml.etree.ElementTree as ET
+density=json.loads((r/'density-drc.json').read_text())
+root=ET.parse(r/'density-drc.lyrdb').getroot()
+dlog=(r/'density-drc.progress').read_text()
+names=[e.text for e in root.findall('./categories/category/name')]
+items=root.findall('./items/item')
+counts={}
+for item in items:
+    category=item.findtext('category')
+    counts[category]=counts.get(category,0)+1
+check(root.findtext('top-cell')=='fft' and len(names)==len(set(names))==37,'density rules')
+check(len(re.findall(r'^SVRF rule \w+: [0-9.]+s$',dlog,re.M))==37 and 'SVRF: 37 rules executed, 0 failed' in dlog,'density execution')
+check(len(items)==density['markers']==43 and counts==density['by_category'],'density markers')
+check(density['execution_errors']==0 and not density['coverage_complete'],'partial deck')
+print('PASS | 37 density/boundary rules | 43 recorded markers | full DRC separate')

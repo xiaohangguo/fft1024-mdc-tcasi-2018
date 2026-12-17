@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report-database>
+ <description>ICS55 DRC (translated from Calibre)</description>
+ <original-file/>
+ <generator>drc: script='ics55.drc'</generator>
+ <top-cell>fft</top-cell>
+ <tags>
+ </tags>
+ <categories>
+  <category>
+   <name>ACT_D_1_min</name>
+   <description>AA density (including dummy AA) in 100umX100um window with step size 50um &gt;= 20% &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ACT_D_1_max</name>
+   <description>AA density (including dummy AA) in 100umX100um window with step size 50um &gt;= 20% &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ACT_D_2</name>
+   <description>AA density inside of dummy block area size up 2.5um, &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ACT_D_3</name>
+   <description>AA density gradienct &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ACT_D_4_min</name>
+   <description>Global AA density for fully chip (including dummy AA) &gt;= 25% &lt;= 75%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>ACT_D_4_max</name>
+   <description>Global AA density for fully chip (including dummy AA) &gt;= 25% &lt;= 75%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>PO_D_1_min</name>
+   <description>Global PO density for fully chip (including dummy) &gt;= 14%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>PO_D_1_max</name>
+   <description>Global PO density for fully chip (including dummy) &lt;= 40%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>PO_D_2_min</name>
+   <description>Local PO density (including dummy) in 100um*100um window with step size: 50um &gt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>PO_D_2_max</name>
+   <description>Local PO density (including dummy) in 100um*100um window with step size: 50um &lt;= 65%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>PO_D_3</name>
+   <description>The poly density difference between any two neighboring checking windows &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MET1_D_1_min</name>
+   <description>M1 density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MET1_D_1_max</name>
+   <description>M1 density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MET1_D_2</name>
+   <description>M1 average density inside the {SIZE dummy block BY 2.5um} area in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>MET1_D_3</name>
+   <description>The difference between M1 density in 100x100 window (including dummy) INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2_D_1_min</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2_D_1_max</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/FUTR/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2_D_2</name>
+   <description>Average density for Mn inside the dummy block area size 2.5um in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M2_D_3</name>
+   <description>The difference between Mn density in 100umX100um those of the adjacent checking windows (including dummy) INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3_D_1_min</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3_D_1_max</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/FUTR/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3_D_2</name>
+   <description>Average density for Mn inside the dummy block area size 2.5um in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M3_D_3</name>
+   <description>The difference between Mn density in 100umX100um those of the adjacent checking windows (including dummy) INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4_D_1_min</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4_D_1_max</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/FUTR/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4_D_2</name>
+   <description>Average density for Mn inside the dummy block area size 2.5um in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M4_D_3</name>
+   <description>The difference between Mn density in 100umX100um those of the adjacent checking windows (including dummy) INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5_D_1_min</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5_D_1_max</name>
+   <description>Mn density (including dummy) in 100umX100um window with step size 50um. INDALL/FUTR/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 80%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5_D_2</name>
+   <description>Average density for Mn inside the dummy block area size 2.5um in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>M5_D_3</name>
+   <description>The difference between Mn density in 100umX100um those of the adjacent checking windows (including dummy) INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking &lt;= 20%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>T4M2_D_1_min</name>
+   <description>T4M2 density (including dummy) in 100umX100um window with step size 50um is &gt;= 20% and &lt;= 85%. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking.</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>T4M2_D_1_max</name>
+   <description>T4M2 density (including dummy) in 100umX100um window with step size 50um is &gt;= 20% and &lt;= 85%. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking.</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>T4M2_D_2</name>
+   <description>T4M2 density inside (T4M2dumb sizing up 2.5um) in 100umX100um window with step size 50um &gt;= 10%</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>T4M2_D_3</name>
+   <description>T4M2 density difference in 100umX100um window &lt;= 20%. INDALL/GRID/SRINGBLK covered areas are excluded for this rule checking.</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>SR_CORNER_1</name>
+   <description>DRM 3.3.46.4: no layout in the 35 um corner triangles of the die when the fab adds the seal ring (no SRINGBLK 354;12 / 354;13)</description>
+   <categories>
+   </categories>
+  </category>
+  <category>
+   <name>FRAME_R_1</name>
+   <description>DRM 3.2.1 / 3.3.46.1: register frame 183;4 must be exactly one rectangle equal to the die (CHIPEDGE)</description>
+   <categories>
+   </categories>
+  </category>
+ </categories>
+ <cells>
+  <cell>
+   <name>fft</name>
+   <variant/>
+   <layout-name/>
+   <references>
+   </references>
+  </cell>
+ </cells>
+ <items>
+  <item>
+   <tags/>
+   <category>ACT_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;450,1415.79;450,1200;400,1200;400,1150;100,1150;100,950;150,950;150,750;250,750;250,700;300,700;300,750;400,750;400,900;250,900;250,1050;450,1050;450,1000;500,1000;500,1050;550,1050;550,1200;600,1200;600,1250;650,1250;650,1300;600,1300;600,1415.79;1415.79,1415.79;1415.79,0;750,0;750,100;950,100;950,150;900,150;900,200;800,200;800,250;600,250;600,150;700,150;700,0/1050,900;1200,900;1200,950;1050,950/950,1000;1050,1000;1050,1100;1150,1100;1150,1200;900,1200;900,1050;950,1050/250,100;500,100;500,150;450,150;450,300;400,300;400,250;250,250;250,200;200,200;200,150;250,150)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>ACT_D_3</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (-1,699;-1,899;199,899;199,699)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>ACT_D_3</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1099,1099;1099,1199;1299,1199;1299,1099)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>ACT_D_3</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (299,1299;299,1416.79;499,1416.79;499,1299)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>ACT_D_4_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>PO_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>PO_D_2_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>MET1_D_3</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,700;0,900;200,900;200,700)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>MET1_D_3</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (300,1300;300,1400;500,1400;500,1300)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (800,0;800,100;950,100;950,150;850,150;850,250;950,250;950,150;1050,150;1050,200;1100,200;1100,250;1150,250;1150,300;1300,300;1300,350;1415.79,350;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (950,400;950,500;1050,500;1050,400)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,400;200,400;200,350;250,350;250,300;300,300;300,350;350,350;350,550;500,550;500,500;600,500;600,400;800,400;800,300;600,300;600,350;450,350;450,250;400,250;400,100;450,100;450,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,550;0,950;100,950;100,850;150,850;150,750;200,750;200,700;250,700;250,600;100,600;100,550)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (500,600;500,650;450,650;450,950;550,950;550,900;600,900;600,800;750,800;750,900;700,900;700,1050;900,1050;900,900;950,900;950,800;900,800;900,750;850,750;850,600;750,600;750,650;650,650;650,600)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,1100;0,1415.79;450,1415.79;450,1315.79;400,1315.79;400,1200;150,1200;150,1150;100,1150;100,1100)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1315.79,800;1315.79,850;1300,850;1300,900;1250,900;1250,950;1200,950;1200,1000;1150,1000;1150,1200;1100,1200;1100,1250;950,1250;950,1200;800,1200;800,1250;750,1250;750,1300;650,1300;650,1315.79;600,1315.79;600,1415.79;1415.79,1415.79;1415.79,800)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M3_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,1100;0,1415.79;450,1415.79;450,1300;400,1300;400,1150;250,1150;250,1200;150,1200;150,1150;100,1150;100,1100)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M3_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1000;100,1000;100,900;150,900;150,750;200,750;200,700;350,700;350,750;400,750;400,850;450,850;450,950;600,950;600,850;700,850;700,700;750,700;750,800;800,800;800,1200;750,1200;750,1050;600,1050;600,1200;650,1200;650,1300;600,1300;600,1415.79;1415.79,1415.79;1415.79,0;750,0;750,100;900,100;900,150;950,150;950,200;1100,200;1100,300;1300,300;1300,350;1315.79,350;1315.79,450;1250,450;1250,500;1200,500;1200,450;1050,450;1050,600;1100,600;1100,650;1200,650;1200,600;1250,600;1250,700;1100,700;1100,800;1150,800;1150,850;1200,850;1200,1000;1150,1000;1150,1200;1100,1200;1100,1250;1000,1250;1000,1200;900,1200;900,1000;950,1000;950,750;1000,750;1000,650;900,650;900,600;950,600;950,500;800,500;800,550;750,550;750,500;650,500;650,400;600,400;600,350;700,350;700,300;850,300;850,200;400,200;400,250;300,250;300,200;250,200;250,150;300,150;300,100;450,100;450,150;600,150;600,50;550,50;550,0/350,550;400,550;400,600;350,600/250,300;300,300;300,350;350,350;350,500;200,500;200,450;100,450;100,400;200,400;200,350;250,350)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M4_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>M5_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0/700,150;850,150;850,200;700,200)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>T4M2_D_1_min</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1391.44,10.65;1391.74,10.95;1405.6,10.95;1405.6,10.65)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1393.24,12.45;1393.54,12.75;1405.6,12.75;1405.6,12.45)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1394.09,13.3;1395.34,14.55;1405.6,14.55;1405.6,13.3)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1396.84,16.05;1397.14,16.35;1405.6,16.35;1405.6,16.05)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1398.09,17.3;1399.29,18.5;1405.6,18.5;1405.6,17.3)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1400.44,19.65;1400.74,19.95;1405.6,19.95;1405.6,19.65)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1402.24,21.45;1402.54,21.75;1405.6,21.75;1405.6,21.45)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (10,10.65;10,10.95;12.8,10.95;12.8,12.45;10,12.45;10,12.75;12.8,12.75;12.8,13.3;10,13.3;10,14.55;12.8,14.55;12.8,16.05;10,16.05;10,16.35;12.8,16.35;12.8,17.3;10,17.3;10,18.5;12.8,18.5;12.8,19.65;10,19.65;10,19.95;12.8,19.95;12.8,21.45;10,21.45;10,21.75;12.8,21.75;12.8,22.2;13.55,21.45;13.4,21.45;13.4,19.95;14.8,19.95;14.8,20.2;17.7,17.3;17.7,16.35;18.65,16.35;18.95,16.05;17.7,16.05;17.7,14.55;20.45,14.55;21.7,13.3;17.7,13.3;17.7,12.75;22.25,12.75;22.55,12.45;17.7,12.45;17.7,10.95;23.3,10.95;23.3,11.7;24.35,10.65/13.4,10.95;15.3,10.95;15.3,12.45;13.4,12.45/13.4,12.75;14.8,12.75;14.8,13.3;13.4,13.3/13.4,14.55;14.8,14.55;14.8,16.05;13.4,16.05/13.4,16.35;14.8,16.35;14.8,17.3;13.4,17.3/13.4,18.5;14.8,18.5;14.8,19.65;13.4,19.65)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (10,23.25;10,23.55;11.45,23.55;11.75,23.25)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1404.04,23.25;1404.34,23.55;1405.6,23.55;1405.6,23.25)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (10,1391.25;10,1391.55;10.76,1391.55;10.46,1391.25)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1405.33,1391.25;1405.03,1391.55;1405.6,1391.55;1405.6,1391.25)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (10,1393.05;10,1393.35;12.56,1393.35;12.26,1393.05)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1403.53,1393.05;1403.23,1393.35;1405.6,1393.35;1405.6,1393.05)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1401.73,1394.85;1401.43,1395.15;1405.6,1395.15;1405.6,1394.85)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1399.93,1396.65;1399.63,1396.95;1405.6,1396.95;1405.6,1396.65)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1398.13,1398.45;1397.83,1398.75;1405.6,1398.75;1405.6,1398.45)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1396.33,1400.25;1396.03,1400.55;1405.6,1400.55;1405.6,1400.25)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1394.53,1402.05;1394.23,1402.35;1405.6,1402.35;1405.6,1402.05)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (12.8,1393.59;12.8,1394.85;10,1394.85;10,1395.15;12.8,1395.15;12.8,1396.65;10,1396.65;10,1396.95;12.8,1396.95;12.8,1398.45;10,1398.45;10,1398.75;12.8,1398.75;12.8,1400.25;10,1400.25;10,1400.55;12.8,1400.55;12.8,1402.05;10,1402.05;10,1402.35;12.8,1402.35;12.8,1403.85;10,1403.85;10,1404.15;23.36,1404.15;23.06,1403.85;17.7,1403.85;17.7,1402.35;21.56,1402.35;21.26,1402.05;17.7,1402.05;17.7,1400.55;19.76,1400.55;19.46,1400.25;17.7,1400.25;17.7,1398.75;17.96,1398.75;14.8,1395.59;14.8,1396.65;13.4,1396.65;13.4,1395.15;14.36,1395.15;14.06,1394.85;13.4,1394.85;13.4,1394.19/13.4,1396.95;14.8,1396.95;14.8,1398.45;13.4,1398.45/13.4,1398.75;14.8,1398.75;14.8,1400.25;13.4,1400.25/13.4,1400.55;14.8,1400.55;14.8,1402.05;13.4,1402.05/13.4,1402.35;15.3,1402.35;15.3,1403.85;13.4,1403.85)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>SR_CORNER_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (1392.73,1403.85;1392.43,1404.15;1405.6,1404.15;1405.6,1403.85)</value>
+   </values>
+  </item>
+  <item>
+   <tags/>
+   <category>FRAME_R_1</category>
+   <cell>fft</cell>
+   <visited>false</visited>
+   <multiplicity>1</multiplicity>
+   <comment/>
+   <image/>
+   <values>
+    <value>polygon: (0,0;0,1415.79;1415.79,1415.79;1415.79,0)</value>
+   </values>
+  </item>
+ </items>
+</report-database>

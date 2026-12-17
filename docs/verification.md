@@ -94,3 +94,9 @@ bash run.sh
 | CT_EN_4a_4b_4c | 1 条，0 执行错误，0 标记 | [8,295.5 秒](../results/enc_heavy.progress) |
 
 准备好上文的 test.lyrdb、evidence.sha256、fft.gds 和 ics55.drc 后，在 /work 运行 `bash enclosure.sh`。[解析器](../flow/verify55/enclosure.py)检查两组规则的并集、重复项、顶层、执行摘要和 XML 项目。原始数据库哈希及分组结果见 [enclosure.json](../results/enclosure.json)。运行时间随系统变化，公开日志的哈希只用于核对归档。完整 DRC 判据保持不变。
+
+## 密度与边界专项检查
+
+使用与全核 LVS 相同的 GDS，选择所有包含 `_D_` 的密度规则和 `SR_CORNER_1`、`FRAME_R_1`。检查使用固定规则版本及 density_edge=check。进程退出码为 0，37 条规则执行错误为 0。按标记数据库统计有 43 条记录，涵盖 13 个分类。[统计](../results/density-drc.json) · [执行日志](../results/density-drc.progress) · [KLayout 标记数据库](../results/density-drc.lyrdb)
+
+这 37 条规则的名称已与固定规则清单比对。SR_CORNER_1 有 21 条，M2_D_1_min 有 7 条，其余分类各有 1 至 3 条。部分边界规则针对芯片边框或密封环，当前 GDS 是裸核，应结合完整芯片设计审查。全规则 DRC 尚无结论。
